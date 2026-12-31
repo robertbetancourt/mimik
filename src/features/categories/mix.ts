@@ -1,7 +1,7 @@
 import i18n from "@/i18n";
 import type { Category, Word } from "@/types/category";
 
-import { categories } from "./registry";
+import { getCategories } from "./registry";
 
 export const MIX_CATEGORY_ID = "mix";
 
@@ -23,7 +23,7 @@ export const FAMILY_MIX_CATEGORY_IDS = [
 
 export function resolveActiveMixCategoryIds(
   savedIds: readonly string[],
-  sourceCategories: readonly Category[] = categories,
+  sourceCategories: readonly Category[] = getCategories(),
 ): string[] {
   const validIds = new Set(sourceCategories.map((c) => c.id));
   const filtered = savedIds.filter((id) => validIds.has(id));
@@ -38,7 +38,7 @@ export function resolveActiveMixCategoryIds(
  */
 export function buildMixWords(
   selectedCategoryIds?: readonly string[],
-  sourceCategories: readonly Category[] = categories,
+  sourceCategories: readonly Category[] = getCategories(),
 ): Word[] {
   const activeIds =
     selectedCategoryIds && selectedCategoryIds.length > 0
@@ -58,12 +58,18 @@ export function buildMixWords(
     );
 }
 
-export const mixCategory: Category = {
-  id: MIX_CATEGORY_ID,
-  titulo: i18n.t("mix.title"),
-  descripcion: i18n.t("mix.description"),
-  version: 1,
-  idioma: i18n.language,
-  ilustracion: "assets/images/categories/mix.png",
-  palabras: buildMixWords(),
-};
+export function getMixCategory(language?: string): Category {
+  const lang = language ?? i18n.language;
+  const source = getCategories(lang);
+  return {
+    id: MIX_CATEGORY_ID,
+    titulo: i18n.t("mix.title", { lng: lang }),
+    descripcion: i18n.t("mix.description", { lng: lang }),
+    version: 1,
+    idioma: lang,
+    ilustracion: "assets/images/categories/mix.png",
+    palabras: buildMixWords(undefined, source),
+  };
+}
+
+export const mixCategory: Category = getMixCategory();

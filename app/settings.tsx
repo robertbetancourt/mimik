@@ -3,6 +3,7 @@ import { useRouter } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
 import {
+  BookOpen,
   ChevronLeft,
   ChevronRight,
   Download,
@@ -33,7 +34,13 @@ import { MIX_CATEGORY_ID } from "@/features/categories/mix";
 import { getStageAccent, STAGE_BASE } from "@/features/gameplay/stage/palette";
 import { StageBackground } from "@/features/gameplay/stage/StageBackground";
 import { mimikExpressions } from "@/features/mimik/expressions";
-import { TILT_THRESHOLDS, type TiltSensitivity, useSettingsStore } from "@/features/settings/settingsStore";
+import { OnboardingSheet } from "@/features/onboarding/OnboardingSheet";
+import {
+  type AppLanguage,
+  TILT_THRESHOLDS,
+  type TiltSensitivity,
+  useSettingsStore,
+} from "@/features/settings/settingsStore";
 import { TiltTester } from "@/features/settings/TiltTester";
 import { formatAppVersion, getInstalledAppVersion } from "@/features/updates/appVersion";
 import { useUpdateStore } from "@/features/updates/updateStore";
@@ -111,10 +118,13 @@ export default function Settings() {
   const setMusicEnabled = useSettingsStore((s) => s.setMusicEnabled);
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
   const setRoadtripMode = useSettingsStore((s) => s.setRoadtripMode);
+  const language = useSettingsStore((s) => s.language);
+  const setLanguage = useSettingsStore((s) => s.setLanguage);
 
   const isCheckingUpdates = useUpdateStore((s) => s.isChecking);
   const checkManually = useUpdateStore((s) => s.checkManually);
   const [updateFeedback, setUpdateFeedback] = useState<UpdateFeedback>("idle");
+  const [tutorialVisible, setTutorialVisible] = useState(false);
 
   const installedVersion = getInstalledAppVersion();
   const versionLabel = formatAppVersion(installedVersion);
@@ -135,6 +145,12 @@ export default function Settings() {
     { label: t("settings.sensitivityLow"), value: "low" },
     { label: t("settings.sensitivityMedium"), value: "medium" },
     { label: t("settings.sensitivityHigh"), value: "high" },
+  ];
+
+  const languageOptions: { label: string; value: AppLanguage }[] = [
+    { label: t("settings.languageAuto"), value: "system" },
+    { label: t("settings.languageEs"), value: "es" },
+    { label: t("settings.languageEn"), value: "en" },
   ];
 
   return (
@@ -208,9 +224,42 @@ export default function Settings() {
           />
         </Panel>
 
+        {/* ── General (Language + Tutorial) ─────────────────────────────── */}
+        <SectionLabel label={t("settings.general")} delay={430} />
+        <Panel delay={450}>
+          <Text style={styles.rowTitle}>{t("settings.language")}</Text>
+          <View className="mt-3">
+            <StageSegmented options={languageOptions} value={language} onChange={setLanguage} />
+          </View>
+        </Panel>
+        <Panel delay={480}>
+          <Pressable
+            accessibilityRole="button"
+            onPress={() => {
+              Haptics.selectionAsync().catch(() => {});
+              setTutorialVisible(true);
+            }}
+            className="flex-row items-center gap-3"
+          >
+            <View
+              style={[
+                styles.iconWrap,
+                { backgroundColor: withAlpha("#A855F7", 0.18), borderColor: withAlpha("#A855F7", 0.4) },
+              ]}
+            >
+              <BookOpen size={18} color="#C084FC" strokeWidth={2.2} />
+            </View>
+            <View className="flex-1">
+              <Text style={styles.rowTitle}>{t("settings.replayTutorial")}</Text>
+              <Text style={styles.rowDescription}>{t("settings.replayTutorialDesc")}</Text>
+            </View>
+            <ChevronRight size={18} color="rgba(255,255,255,0.45)" />
+          </Pressable>
+        </Panel>
+
         {/* ── Updates ────────────────────────────────────────────────────── */}
-        <SectionLabel label={t("updates.section")} delay={440} />
-        <Panel delay={470}>
+        <SectionLabel label={t("updates.section")} delay={510} />
+        <Panel delay={530}>
           <Pressable
             accessibilityRole="button"
             disabled={isCheckingUpdates}
@@ -246,11 +295,13 @@ export default function Settings() {
           ) : null}
         </Panel>
 
-        <Animated.View entering={FadeIn.delay(520).duration(400)} className="mt-10 items-center">
+        <Animated.View entering={FadeIn.delay(560).duration(400)} className="mt-10 items-center">
           <Image source={mimikExpressions.lookingAtYou} resizeMode="contain" style={{ width: 72, height: 72 }} />
           <Text style={styles.version}>Mimik · {versionLabel}</Text>
         </Animated.View>
       </ScrollView>
+
+      <OnboardingSheet visible={tutorialVisible} onComplete={() => setTutorialVisible(false)} />
     </View>
   );
 }

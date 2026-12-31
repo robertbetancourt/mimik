@@ -185,7 +185,14 @@
     "tiltCorrect": "Correcto",
     "tiltPass": "Pasar",
     "tiltNeutral": "Centrado",
-    "tiltUnavailable": "Sensor no disponible en este dispositivo."
+    "tiltUnavailable": "Sensor no disponible en este dispositivo.",
+    "general": "General",
+    "language": "Idioma",
+    "languageAuto": "Auto",
+    "languageEs": "Español",
+    "languageEn": "English",
+    "replayTutorial": "Ver tutorial",
+    "replayTutorialDesc": "Repasa cómo jugar Mimik paso a paso"
   },
   "history": {
     "title": "Historial",

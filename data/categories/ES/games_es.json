@@ -29,32 +29,32 @@
     {
       "id": "fall-guys",
       "texto": "Fall Guys",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "rocket-league",
       "texto": "Rocket League",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "league-of-legends",
       "texto": "League of Legends",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "valorant",
       "texto": "Valorant",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "counter-strike",
       "texto": "Counter-Strike",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "apex-legends",
       "texto": "Apex Legends",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "call-of-duty",
@@ -64,202 +64,202 @@
     {
       "id": "halo",
       "texto": "Halo",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "battlefield",
       "texto": "Battlefield",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "doom",
       "texto": "DOOM",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "overwatch",
       "texto": "Overwatch",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "rainbow-six-siege",
       "texto": "Rainbow Six Siege",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "pubg",
       "texto": "PUBG",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "half-life",
       "texto": "Half-Life",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "left-4-dead",
       "texto": "Left 4 Dead",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "team-fortress",
       "texto": "Team Fortress",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bioshock",
       "texto": "BioShock",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "borderlands",
       "texto": "Borderlands",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "xcom",
       "texto": "XCOM",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "wolfenstein",
       "texto": "Wolfenstein",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "mafia",
       "texto": "Mafia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "max-payne",
       "texto": "Max Payne",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "alan-wake",
       "texto": "Alan Wake",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "control",
       "texto": "Control",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "just-cause",
       "texto": "Just Cause",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "saints-row",
       "texto": "Saints Row",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "payday",
       "texto": "PAYDAY",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "littlebigplanet",
       "texto": "LittleBigPlanet",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "journey",
       "texto": "Journey",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "worms",
       "texto": "Worms",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "goat-simulator",
       "texto": "Goat Simulator",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "surgeon-simulator",
       "texto": "Surgeon Simulator",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "human-fall-flat",
       "texto": "Human: Fall Flat",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "gang-beasts",
       "texto": "Gang Beasts",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "overcooked",
       "texto": "Overcooked!",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "moving-out",
       "texto": "Moving Out",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "it-takes-two",
       "texto": "It Takes Two",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "a-way-out",
       "texto": "A Way Out",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "phasmophobia",
       "texto": "Phasmophobia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "ark",
       "texto": "ARK",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "rust",
       "texto": "Rust",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "palworld",
       "texto": "Palworld",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "sea-of-thieves",
       "texto": "Sea of Thieves",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "no-mans-sky",
       "texto": "No Man's Sky",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "destiny",
       "texto": "Destiny",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "marvel-rivals",
       "texto": "Marvel Rivals",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "osu",
       "texto": "osu!",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "beat-saber",
@@ -269,7 +269,7 @@
     {
       "id": "guitar-hero",
       "texto": "Guitar Hero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "rock-band",
@@ -284,7 +284,7 @@
     {
       "id": "just-dance",
       "texto": "Just Dance",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "skate",
@@ -294,17 +294,17 @@
     {
       "id": "ssx",
       "texto": "SSX",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "medal-of-honor",
       "texto": "Medal of Honor",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "command-and-conquer",
       "texto": "Command & Conquer",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "star-wars-battlefront",
@@ -314,47 +314,47 @@
     {
       "id": "free-fire",
       "texto": "Free Fire",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "clash-royale",
       "texto": "Clash Royale",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "clash-of-clans",
       "texto": "Clash of Clans",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "brawl-stars",
       "texto": "Brawl Stars",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pokemon-go",
       "texto": "Pokémon GO",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "candy-crush-saga",
       "texto": "Candy Crush Saga",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "subway-surfers",
       "texto": "Subway Surfers",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "temple-run",
       "texto": "Temple Run",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "angry-birds",
       "texto": "Angry Birds",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "geometry-dash",
@@ -364,7 +364,7 @@
     {
       "id": "plants-vs-zombies",
       "texto": "Plants vs. Zombies",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "super-mario-bros",
@@ -389,7 +389,7 @@
     {
       "id": "zelda",
       "texto": "Zelda",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "animal-crossing",
@@ -404,17 +404,17 @@
     {
       "id": "metroid",
       "texto": "Metroid",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "donkey-kong",
       "texto": "Donkey Kong",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pokemon",
       "texto": "Pokémon",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "sonic-the-hedgehog",
@@ -434,22 +434,22 @@
     {
       "id": "pac-man",
       "texto": "Pac-Man",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tetris",
       "texto": "Tetris",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "street-fighter",
       "texto": "Street Fighter",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "mortal-kombat",
       "texto": "Mortal Kombat",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tekken",
@@ -459,7 +459,7 @@
     {
       "id": "fifa",
       "texto": "FIFA",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "nba-2k",
@@ -489,17 +489,17 @@
     {
       "id": "the-sims",
       "texto": "Los Sims",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "simcity",
       "texto": "SimCity",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "civilization",
       "texto": "Civilization",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "age-of-empires",
@@ -509,7 +509,7 @@
     {
       "id": "starcraft",
       "texto": "StarCraft",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "world-of-warcraft",
@@ -519,7 +519,7 @@
     {
       "id": "diablo",
       "texto": "Diablo",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "fallout",
@@ -539,12 +539,12 @@
     {
       "id": "red-dead-redemption-2",
       "texto": "Red Dead Redemption 2",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "grand-theft-auto-v",
       "texto": "GTA V",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "assassins-creed",
@@ -569,7 +569,7 @@
     {
       "id": "resident-evil",
       "texto": "Resident Evil",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "silent-hill",
@@ -629,7 +629,7 @@
     {
       "id": "final-fantasy",
       "texto": "Final Fantasy",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "mega-man",
@@ -664,22 +664,22 @@
     {
       "id": "genshin-impact",
       "texto": "Genshin Impact",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "the-last-of-us",
       "texto": "The Last of Us",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "god-of-war",
       "texto": "God of War",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "uncharted",
       "texto": "Uncharted",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "ratchet-and-clank",
@@ -719,7 +719,7 @@
     {
       "id": "dragon-ball",
       "texto": "Dragon Ball",
-      "dificultad": "dificil"
+      "dificultad": "normal"
     },
     {
       "id": "the-elder-scrolls",

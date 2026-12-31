@@ -23,7 +23,7 @@ import {
   resolveActiveMixCategoryIds,
 } from "@/features/categories/mix";
 import { MixCategorySelector } from "@/features/categories/MixCategorySelector";
-import { categories as baseCategories } from "@/features/categories/registry";
+import { getCategories } from "@/features/categories/registry";
 import { endTurnSounds } from "@/features/gameplay/endTurnSounds";
 import { getStageAccent, STAGE_BASE } from "@/features/gameplay/stage/palette";
 import { StageBackground } from "@/features/gameplay/stage/StageBackground";
@@ -56,7 +56,7 @@ function formatRoundsStep(index: number): string {
 export default function GameSetup() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   useLockOrientation(ScreenOrientation.OrientationLock.PORTRAIT_UP);
 
   const selectedCategoryId = useMatchStore((state) => state.selectedCategoryId);
@@ -89,9 +89,10 @@ export default function GameSetup() {
   const [editingPlayerId, setEditingPlayerId] = useState<string | null>(null);
   const editingPlayer = players.find((player) => player.id === editingPlayerId) ?? null;
 
+  const baseCategories = getCategories(i18n.language);
   const isMix = selectedCategoryId === MIX_CATEGORY_ID;
   const activeMixCategoryIds = resolveActiveMixCategoryIds(mixCategoryIds, baseCategories);
-  const category = selectedCategoryId ? getCategoryById(selectedCategoryId) : undefined;
+  const category = selectedCategoryId ? getCategoryById(selectedCategoryId, i18n.language) : undefined;
   const displayedWordCount = isMix
     ? buildMixWords(activeMixCategoryIds, baseCategories).length
     : (category?.palabras.length ?? 0);

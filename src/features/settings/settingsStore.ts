@@ -1,6 +1,17 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import * as Localization from "expo-localization";
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
+
+import i18n from "@/i18n";
+
+export type AppLanguage = "system" | "es" | "en";
+
+export function resolveAppLanguage(preference: AppLanguage): "es" | "en" {
+  if (preference === "es" || preference === "en") return preference;
+  const deviceLanguage = Localization.getLocales()[0]?.languageCode;
+  return deviceLanguage === "en" ? "en" : "es";
+}
 
 // Sensitivity presets map to the accelerometer threshold used in useTiltSensor.
 // Lower value = more sensitive (triggers on a smaller tilt).
@@ -45,6 +56,10 @@ interface SettingsState {
    */
   mixCategoryIds: string[];
   setMixCategoryIds: (categoryIds: string[]) => void;
+
+  /** Preferred UI and word language ("system" follows the device locale). */
+  language: AppLanguage;
+  setLanguage: (language: AppLanguage) => void;
 }
 
 export const useSettingsStore = create<SettingsState>()(
@@ -64,10 +79,26 @@ export const useSettingsStore = create<SettingsState>()(
 
       mixCategoryIds: [],
       setMixCategoryIds: (mixCategoryIds) => set({ mixCategoryIds }),
+
+      language: "system",
+      setLanguage: (language) => {
+        set({ language });
+        const resolved = resolveAppLanguage(language);
+        if (i18n.language !== resolved) {
+          i18n.changeLanguage(resolved).catch(() => {});
+        }
+      },
     }),
     {
       name: "mimik-settings-storage",
       storage: createJSONStorage(() => AsyncStorage),
+      onRehydrateStorage: () => (state) => {
+        if (!state) return;
+        const resolved = resolveAppLanguage(state.language ?? "system");
+        if (i18n.language !== resolved) {
+          i18n.changeLanguage(resolved).catch(() => {});
+        }
+      },
     },
   ),
 );

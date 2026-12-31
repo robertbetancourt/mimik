@@ -21,6 +21,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { getCategoryById } from "@/features/categories";
 import { buildMixWords, MIX_CATEGORY_ID } from "@/features/categories/mix";
+import { getCategories } from "@/features/categories/registry";
 import { endTurnSounds } from "@/features/gameplay/endTurnSounds";
 import { usePlayedWordsStore } from "@/features/gameplay/playedWordsStore";
 import { KineticWord } from "@/features/gameplay/stage/KineticWord";
@@ -87,7 +88,7 @@ function SecondsReadout({ seconds, urgent }: { seconds: number; urgent: boolean 
 
 export default function Gameplay() {
   const router = useRouter();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const insets = useSafeAreaInsets();
   const { width, height } = useWindowDimensions();
   useLockOrientation(ScreenOrientation.OrientationLock.LANDSCAPE);
@@ -101,7 +102,7 @@ export default function Gameplay() {
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
   const mixCategoryIds = useSettingsStore((s) => s.mixCategoryIds);
   const isMix = selectedCategoryId === MIX_CATEGORY_ID;
-  const category = selectedCategoryId ? getCategoryById(selectedCategoryId) : undefined;
+  const category = selectedCategoryId ? getCategoryById(selectedCategoryId, i18n.language) : undefined;
   const accent = getStageAccent(selectedCategoryId);
 
   const effectiveDuration = survivalMode ? SURVIVAL_START_SECONDS : roundDurationSeconds;
@@ -117,8 +118,8 @@ export default function Gameplay() {
   const currentPlayer = players[currentPlayerIndex];
 
   const allCategoryWords = useMemo(
-    () => (isMix ? buildMixWords(mixCategoryIds) : (category?.palabras ?? [])),
-    [isMix, mixCategoryIds, category],
+    () => (isMix ? buildMixWords(mixCategoryIds, getCategories(i18n.language)) : (category?.palabras ?? [])),
+    [isMix, mixCategoryIds, i18n.language, category],
   );
 
   // Progressive difficulty filter:

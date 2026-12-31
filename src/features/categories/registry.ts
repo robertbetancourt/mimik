@@ -66,8 +66,15 @@ const categoriesEn: Category[] = [
   animeEn,
 ] as unknown as Category[];
 
+import i18n from "@/i18n";
+
 // Only Spanish and English content exists today — any other device language
 // falls back to Spanish rather than guessing at a partial translation.
 const deviceLanguage = Localization.getLocales()[0]?.languageCode;
 
-export const categories: Category[] = deviceLanguage === "en" ? categoriesEn : categoriesEs;
+export function getCategories(language?: string): Category[] {
+  const lang = (language ?? i18n.language ?? deviceLanguage ?? "es").toLowerCase();
+  return lang.startsWith("en") ? categoriesEn : categoriesEs;
+}
+
+export const categories: Category[] = getCategories();

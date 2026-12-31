@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
 import { History, Settings } from "lucide-react-native";
-import { useCallback, useEffect } from "react";
+import { useCallback, useEffect, useMemo } from "react";
 import { useTranslation } from "react-i18next";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import Animated, { BounceInDown, FadeIn, FadeInDown } from "react-native-reanimated";
@@ -11,7 +11,7 @@ import { SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context"
 import { MimikIdle } from "@/components/effects/MimikIdle";
 import { KineticText } from "@/components/stage/KineticText";
 import { StageGlow } from "@/components/stage/StageGlow";
-import { allCategories, getCategoryById } from "@/features/categories";
+import { getAllCategories, getCategoryById } from "@/features/categories";
 import { CategoryGrid } from "@/features/categories/CategoryGrid";
 import { MIX_CATEGORY_ID } from "@/features/categories/mix";
 import { getStageAccent, STAGE_BASE } from "@/features/gameplay/stage/palette";
@@ -33,7 +33,7 @@ const MIMIK_SIZE = 140;
 export default function CategorySelection() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const selectCategory = useMatchStore((state) => state.selectCategory);
   const loadPreset = useMatchStore((state) => state.loadPreset);
   const lastPlayers = usePresetStore((state) => state.lastPlayers);
@@ -60,7 +60,8 @@ export default function CategorySelection() {
     [selectCategory, router],
   );
 
-  const lastCategory = getCategoryById(lastCategoryId || MIX_CATEGORY_ID);
+  const allCategories = useMemo(() => getAllCategories(i18n.language), [i18n.language]);
+  const lastCategory = getCategoryById(lastCategoryId || MIX_CATEGORY_ID, i18n.language);
   const hasLastGroup = Boolean(lastPlayers && lastPlayers.length > 0);
 
   return (

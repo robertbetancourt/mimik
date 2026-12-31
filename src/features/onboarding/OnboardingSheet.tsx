@@ -1,5 +1,5 @@
 import * as Haptics from "expo-haptics";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Image, Pressable, StyleSheet, Text, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
@@ -68,6 +68,13 @@ export function OnboardingSheet({ visible, onComplete }: OnboardingSheetProps) {
   const { t } = useTranslation();
   const [pageIndex, setPageIndex] = useState(0);
   const [direction, setDirection] = useState<"forward" | "back">("forward");
+
+  useEffect(() => {
+    if (visible) {
+      setPageIndex(0);
+      setDirection("forward");
+    }
+  }, [visible]);
 
   const isFirstPage = pageIndex === 0;
   const isLastPage = pageIndex === PAGE_COUNT - 1;

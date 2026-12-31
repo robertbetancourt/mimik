@@ -19,7 +19,7 @@
     {
       "id": "better-call-saul",
       "texto": "Better Call Saul",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "game-of-thrones",
@@ -29,7 +29,7 @@
     {
       "id": "house-of-the-dragon",
       "texto": "La Casa del Dragón",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "stranger-things",
@@ -39,7 +39,7 @@
     {
       "id": "dark",
       "texto": "Dark",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "merlina",
@@ -64,22 +64,22 @@
     {
       "id": "how-i-met-your-mother",
       "texto": "Cómo Conocí a Tu Madre",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "modern-family",
       "texto": "Modern Family",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "two-and-a-half-men",
       "texto": "Two and a Half Men",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "brooklyn-nine-nine",
       "texto": "Brooklyn Nine-Nine",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-simpsons",
@@ -99,12 +99,12 @@
     {
       "id": "futurama",
       "texto": "Futurama",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "rick-and-morty",
       "texto": "Rick y Morty",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "spongebob-squarepants",
@@ -119,7 +119,7 @@
     {
       "id": "regular-show",
       "texto": "Un Show Más",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "phineas-and-ferb",
@@ -129,97 +129,97 @@
     {
       "id": "gravity-falls",
       "texto": "Gravity Falls",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "avatar-the-last-airbender",
       "texto": "Avatar: La Leyenda de Aang",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-legend-of-korra",
       "texto": "La Leyenda de Korra",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "teen-titans",
       "texto": "Los Jóvenes Titanes",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "naruto-shippuden",
       "texto": "Naruto Shippuden",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "one-piece",
       "texto": "One Piece",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bleach",
       "texto": "Bleach",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "death-note",
       "texto": "Death Note",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "attack-on-titan",
       "texto": "Ataque a los Titanes",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "demon-slayer",
       "texto": "Guardianes de la Noche",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "jujutsu-kaisen",
       "texto": "Jujutsu Kaisen",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "my-hero-academia",
       "texto": "My Hero Academia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "one-punch-man",
       "texto": "One Punch Man",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "spy-x-family",
       "texto": "Spy x Family",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "chainsaw-man",
       "texto": "Chainsaw Man",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "fullmetal-alchemist-brotherhood",
       "texto": "Fullmetal Alchemist: Brotherhood",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "hunter-x-hunter",
       "texto": "Hunter × Hunter",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "cobra-kai",
       "texto": "Cobra Kai",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "lupin",
       "texto": "Lupin",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "la-casa-de-papel",
@@ -234,17 +234,17 @@
     {
       "id": "elite",
       "texto": "Élite",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "vikingos",
       "texto": "Vikingos",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "peaky-blinders",
       "texto": "Peaky Blinders",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "chernobyl",
@@ -264,7 +264,7 @@
     {
       "id": "house",
       "texto": "Dr. House",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "greys-anatomy",
@@ -504,7 +504,7 @@
     {
       "id": "thundercats",
       "texto": "ThunderCats",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "garfield-and-friends",
@@ -539,7 +539,7 @@
     {
       "id": "married-with-children",
       "texto": "Casados con Hijos",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "fresh-prince-of-bel-air",
@@ -554,7 +554,7 @@
     {
       "id": "saved-by-the-bell",
       "texto": "Salvados por la Campana",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-nanny",
@@ -649,7 +649,7 @@
     {
       "id": "money-heist-korea",
       "texto": "La Casa de Papel: Corea",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "yellowstone",
@@ -659,7 +659,7 @@
     {
       "id": "the-bear",
       "texto": "The Bear",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "arcane",
@@ -669,12 +669,12 @@
     {
       "id": "bluey",
       "texto": "Bluey",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bojack-horseman",
       "texto": "BoJack Horseman",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "the-witcher",

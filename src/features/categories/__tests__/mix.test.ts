@@ -12,6 +12,7 @@ jest.mock("@/i18n", () => ({
 
 jest.mock("../registry", () => ({
   categories: [],
+  getCategories: () => [],
 }));
 
 const MOCK_CATEGORIES: Category[] = [
