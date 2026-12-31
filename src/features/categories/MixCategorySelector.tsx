@@ -1,5 +1,4 @@
 import * as Haptics from "expo-haptics";
-import { Check } from "lucide-react-native";
 import { useTranslation } from "react-i18next";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -122,11 +121,6 @@ export function MixCategorySelector({
                   : styles.chipInactive,
               ]}
             >
-              {active ? (
-                <Check size={14} color={accent.a} strokeWidth={2.8} />
-              ) : (
-                <View style={[styles.inactiveDot, { backgroundColor: withAlpha(accent.a, 0.45) }]} />
-              )}
               <Text
                 style={[
                   styles.chipText,
@@ -139,8 +133,6 @@ export function MixCategorySelector({
           );
         })}
       </View>
-
-      <Text style={styles.hint}>{t("mix.customizeHint")}</Text>
     </View>
   );
 }
@@ -188,22 +180,14 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   chip: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6,
     borderRadius: 999,
     borderWidth: 1,
-    paddingHorizontal: 12,
+    paddingHorizontal: 14,
     paddingVertical: 8,
   },
   chipInactive: {
     borderColor: "rgba(255,255,255,0.10)",
     backgroundColor: "rgba(255,255,255,0.03)",
-  },
-  inactiveDot: {
-    width: 7,
-    height: 7,
-    borderRadius: 4,
   },
   chipText: {
     fontFamily: "Urbanist_600SemiBold",
@@ -214,11 +198,5 @@ const styles = StyleSheet.create({
   },
   chipTextInactive: {
     color: "rgba(255,255,255,0.42)",
-  },
-  hint: {
-    marginTop: 12,
-    fontFamily: "Urbanist_400Regular",
-    fontSize: 12,
-    color: "rgba(255,255,255,0.45)",
   },
 });

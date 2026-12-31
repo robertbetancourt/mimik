@@ -1,5 +1,5 @@
 import * as Haptics from "expo-haptics";
-import { ChevronLeft, ChevronRight, Minus, Play, Plus } from "lucide-react-native";
+import { ChevronLeft, ChevronRight, Minus, Plus } from "lucide-react-native";
 import { useEffect, useState, type ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import Animated, { useAnimatedStyle, useSharedValue, withSequence, withSpring, withTiming } from "react-native-reanimated";
@@ -88,7 +88,7 @@ interface StageSoundSelectorProps {
   onPreview: (id: string) => void;
 }
 
-/** ‹ sound name ▶ › — changing the sound also previews it. */
+/** ‹ sound name › — changing or tapping the sound previews it. */
 export function StageSoundSelector({ label, options, selectedId, onChange, onPreview }: StageSoundSelectorProps) {
   const selectedIndex = Math.max(
     options.findIndex((o) => o.id === selectedId),
@@ -109,14 +109,19 @@ export function StageSoundSelector({ label, options, selectedId, onChange, onPre
         <RoundButton onPress={() => selectByOffset(-1)}>
           <ChevronLeft size={20} color="#FFFFFF" />
         </RoundButton>
-        <View className="flex-1 flex-row items-center justify-center gap-3">
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => {
+            Haptics.selectionAsync();
+            onPreview(selectedId);
+          }}
+          hitSlop={8}
+          className="flex-1 items-center justify-center py-2"
+        >
           <Animated.Text key={selected?.id} style={styles.soundName}>
             {selected?.label}
           </Animated.Text>
-          <RoundButton filled onPress={() => onPreview(selectedId)}>
-            <Play size={14} color="#FFFFFF" fill="#FFFFFF" />
-          </RoundButton>
-        </View>
+        </Pressable>
         <RoundButton onPress={() => selectByOffset(1)}>
           <ChevronRight size={20} color="#FFFFFF" />
         </RoundButton>

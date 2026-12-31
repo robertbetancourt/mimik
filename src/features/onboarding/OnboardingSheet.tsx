@@ -144,6 +144,7 @@ export function OnboardingSheet({ visible, onComplete }: OnboardingSheetProps) {
             ) : null}
             <View style={{ flex: 1 }}>
               <PrimaryButton
+                tone="accent"
                 label={isLastPage ? t("onboarding.letsPlay") : t("onboarding.next")}
                 onPress={goNext}
               />
