@@ -32,6 +32,7 @@ yarn-error.*
 
 # env files (secrets, API keys)
 .env
+.env.*
 .env*.local
 
 # native credentials, if ever switched from EAS-managed to local

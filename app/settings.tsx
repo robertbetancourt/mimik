@@ -1,12 +1,28 @@
-import Constants from "expo-constants";
 import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
-import { ChevronLeft, Hand, Music, type LucideIcon, Zap } from "lucide-react-native";
-import type { ReactNode } from "react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  Download,
+  Hand,
+  Music,
+  type LucideIcon,
+  Zap,
+} from "lucide-react-native";
+import { type ReactNode, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Image, Pressable, ScrollView, StyleSheet, Switch, Text, View } from "react-native";
+import {
+  ActivityIndicator,
+  Image,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Switch,
+  Text,
+  View,
+} from "react-native";
 import Animated, { FadeIn, FadeInDown } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -19,6 +35,8 @@ import { StageBackground } from "@/features/gameplay/stage/StageBackground";
 import { mimikExpressions } from "@/features/mimik/expressions";
 import { TILT_THRESHOLDS, type TiltSensitivity, useSettingsStore } from "@/features/settings/settingsStore";
 import { TiltTester } from "@/features/settings/TiltTester";
+import { formatAppVersion, getInstalledAppVersion } from "@/features/updates/appVersion";
+import { useUpdateStore } from "@/features/updates/updateStore";
 import { useLockOrientation } from "@/lib/useLockOrientation";
 
 const ACCENT = getStageAccent(MIX_CATEGORY_ID);
@@ -77,6 +95,8 @@ function ToggleRow({
   );
 }
 
+type UpdateFeedback = "idle" | "up-to-date" | "error";
+
 export default function Settings() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
@@ -92,7 +112,24 @@ export default function Settings() {
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
   const setRoadtripMode = useSettingsStore((s) => s.setRoadtripMode);
 
-  const appVersion = Constants.expoConfig?.version ?? "—";
+  const isCheckingUpdates = useUpdateStore((s) => s.isChecking);
+  const checkManually = useUpdateStore((s) => s.checkManually);
+  const [updateFeedback, setUpdateFeedback] = useState<UpdateFeedback>("idle");
+
+  const installedVersion = getInstalledAppVersion();
+  const versionLabel = formatAppVersion(installedVersion);
+
+  const handleCheckUpdates = async () => {
+    if (isCheckingUpdates) return;
+    Haptics.selectionAsync().catch(() => {});
+    setUpdateFeedback("idle");
+    const result = await checkManually();
+    if (result.status === "up-to-date") {
+      setUpdateFeedback("up-to-date");
+    } else if (result.status === "error") {
+      setUpdateFeedback("error");
+    }
+  };
 
   const sensitivityOptions: { label: string; value: TiltSensitivity }[] = [
     { label: t("settings.sensitivityLow"), value: "low" },
@@ -171,9 +208,47 @@ export default function Settings() {
           />
         </Panel>
 
-        <Animated.View entering={FadeIn.delay(500).duration(400)} className="mt-10 items-center">
+        {/* ── Updates ────────────────────────────────────────────────────── */}
+        <SectionLabel label={t("updates.section")} delay={440} />
+        <Panel delay={470}>
+          <Pressable
+            accessibilityRole="button"
+            disabled={isCheckingUpdates}
+            onPress={handleCheckUpdates}
+            className="flex-row items-center gap-3"
+          >
+            <View
+              style={[
+                styles.iconWrap,
+                { backgroundColor: withAlpha(ON_COLOR, 0.18), borderColor: withAlpha(ON_COLOR, 0.4) },
+              ]}
+            >
+              <Download size={18} color={ON_COLOR} strokeWidth={2.2} />
+            </View>
+            <View className="flex-1">
+              <Text style={styles.rowTitle}>{t("updates.checkTitle")}</Text>
+              <Text style={styles.rowDescription}>
+                {isCheckingUpdates ? t("updates.checking") : t("updates.checkDesc")}
+              </Text>
+            </View>
+            {isCheckingUpdates ? (
+              <ActivityIndicator size="small" color={ON_COLOR} />
+            ) : (
+              <ChevronRight size={18} color="rgba(255,255,255,0.45)" />
+            )}
+          </Pressable>
+
+          {updateFeedback === "up-to-date" ? (
+            <Text style={styles.updateStatusOk}>{t("updates.upToDate")}</Text>
+          ) : null}
+          {updateFeedback === "error" ? (
+            <Text style={styles.updateStatusError}>{t("updates.checkError")}</Text>
+          ) : null}
+        </Panel>
+
+        <Animated.View entering={FadeIn.delay(520).duration(400)} className="mt-10 items-center">
           <Image source={mimikExpressions.lookingAtYou} resizeMode="contain" style={{ width: 72, height: 72 }} />
-          <Text style={styles.version}>Mimik · v{appVersion}</Text>
+          <Text style={styles.version}>Mimik · {versionLabel}</Text>
         </Animated.View>
       </ScrollView>
     </View>
@@ -219,5 +294,17 @@ const styles = StyleSheet.create({
   },
   rowTitle: { fontFamily: "Urbanist_700Bold", fontSize: 16, color: "#FFFFFF" },
   rowDescription: { marginTop: 2, fontFamily: "Urbanist_400Regular", fontSize: 13, color: "rgba(255,255,255,0.55)" },
+  updateStatusOk: {
+    marginTop: 12,
+    fontFamily: "Urbanist_600SemiBold",
+    fontSize: 13,
+    color: "#34D399",
+  },
+  updateStatusError: {
+    marginTop: 12,
+    fontFamily: "Urbanist_600SemiBold",
+    fontSize: 13,
+    color: "#FF9A6B",
+  },
   version: { marginTop: 8, fontFamily: "Urbanist_600SemiBold", fontSize: 12, color: "rgba(255,255,255,0.4)" },
 });

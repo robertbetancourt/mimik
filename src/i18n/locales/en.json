@@ -200,5 +200,19 @@
     "cancel": "Cancel",
     "players_one": "{{count}} player",
     "players_other": "{{count}} players"
+  },
+  "updates": {
+    "section": "Updates",
+    "checkTitle": "Check for updates",
+    "checkDesc": "See if a newer version of Mimik is available",
+    "checking": "Checking for updates...",
+    "upToDate": "You already have the latest version.",
+    "checkError": "Couldn't check for updates right now.",
+    "modalTitle": "New update available!",
+    "whatsNew": "What's new",
+    "download": "Download update",
+    "later": "Later",
+    "skipVersion": "Skip this version",
+    "invalidLink": "Couldn't open the download link."
   }
 }

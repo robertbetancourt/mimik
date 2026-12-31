@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
 import { History, Settings } from "lucide-react-native";
-import { useCallback } from "react";
+import { useCallback, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import Animated, { BounceInDown, FadeIn, FadeInDown } from "react-native-reanimated";
@@ -24,6 +24,7 @@ import { mimikExpressions } from "@/features/mimik/expressions";
 import { OnboardingSheet } from "@/features/onboarding/OnboardingSheet";
 import { useOnboarding } from "@/features/onboarding/useOnboarding";
 import { usePresetStore } from "@/features/players/presetStore";
+import { useUpdateStore } from "@/features/updates/updateStore";
 import { useLockOrientation } from "@/lib/useLockOrientation";
 
 const HOME_ACCENT = getStageAccent(MIX_CATEGORY_ID);
@@ -39,8 +40,15 @@ export default function CategorySelection() {
   const lastCategoryId = usePresetStore((state) => state.lastCategoryId);
   const matchCount = useHistoryStore((state) => state.records.length);
   const { shouldShow: showOnboarding, markCompleted: completeOnboarding } = useOnboarding();
+  const checkSilentlyOnStartup = useUpdateStore((state) => state.checkSilentlyOnStartup);
 
   useLockOrientation(ScreenOrientation.OrientationLock.PORTRAIT_UP);
+
+  useEffect(() => {
+    if (!showOnboarding) {
+      checkSilentlyOnStartup().catch(() => {});
+    }
+  }, [showOnboarding, checkSilentlyOnStartup]);
 
   // Stable identity so the memoized category cards don't all re-render
   // whenever Home does.

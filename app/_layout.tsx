@@ -19,6 +19,8 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { AnimatedSplashScreen } from "@/components/ui/AnimatedSplashScreen";
 import { STAGE_BASE } from "@/features/gameplay/stage/palette";
+import { UpdateModal } from "@/features/updates/UpdateModal";
+import { useUpdateStore } from "@/features/updates/updateStore";
 
 SplashScreen.preventAutoHideAsync();
 
@@ -53,6 +55,10 @@ export default function RootLayout() {
   });
 
   const [splashAnimationFinished, setSplashAnimationFinished] = useState(false);
+  const pendingRelease = useUpdateStore((state) => state.pendingRelease);
+  const updateModalVisible = useUpdateStore((state) => state.modalVisible);
+  const dismissForNow = useUpdateStore((state) => state.dismissForNow);
+  const skipCurrentRelease = useUpdateStore((state) => state.skipCurrentRelease);
   useDarkSystemBars();
 
   if (!fontsLoaded) {
@@ -77,6 +83,12 @@ export default function RootLayout() {
             <Stack.Screen name="history" options={{ contentStyle: { backgroundColor: STAGE_BASE } }} />
             <Stack.Screen name="settings" options={{ contentStyle: { backgroundColor: STAGE_BASE } }} />
           </Stack>
+          <UpdateModal
+            visible={updateModalVisible}
+            release={pendingRelease}
+            onLater={dismissForNow}
+            onSkip={skipCurrentRelease}
+          />
           {!splashAnimationFinished && (
             <AnimatedSplashScreen
               onAnimationFinish={() => setSplashAnimationFinished(true)}
