@@ -17,6 +17,13 @@ import { StageSegmented } from "@/components/stage/StageSegmented";
 import { PrimaryButton } from "@/components/ui/PrimaryButton";
 import { getCategoryById } from "@/features/categories";
 import { categoryIllustrations } from "@/features/categories/illustrations";
+import {
+  buildMixWords,
+  MIX_CATEGORY_ID,
+  resolveActiveMixCategoryIds,
+} from "@/features/categories/mix";
+import { MixCategorySelector } from "@/features/categories/MixCategorySelector";
+import { categories as baseCategories } from "@/features/categories/registry";
 import { endTurnSounds } from "@/features/gameplay/endTurnSounds";
 import { getStageAccent, STAGE_BASE } from "@/features/gameplay/stage/palette";
 import { StageBackground } from "@/features/gameplay/stage/StageBackground";
@@ -25,6 +32,7 @@ import { MAX_PLAYERS, MIN_PLAYERS, ROUND_DURATIONS_SECONDS, ROUND_STEPS, useMatc
 import { PlayerEditorSheet } from "@/features/players/PlayerEditorSheet";
 import { PlayerGrid } from "@/features/players/PlayerGrid";
 import { usePresetStore } from "@/features/players/presetStore";
+import { useSettingsStore } from "@/features/settings/settingsStore";
 import { useLockOrientation } from "@/lib/useLockOrientation";
 
 const roundDurationOptions = ROUND_DURATIONS_SECONDS.map((seconds) => ({
@@ -74,12 +82,19 @@ export default function GameSetup() {
   const goldenWordsEnabled = useMatchStore((state) => state.goldenWordsEnabled);
   const setGoldenWordsEnabled = useMatchStore((state) => state.setGoldenWordsEnabled);
   const saveLastMatch = usePresetStore((state) => state.saveLastMatch);
+  const mixCategoryIds = useSettingsStore((state) => state.mixCategoryIds);
+  const setMixCategoryIds = useSettingsStore((state) => state.setMixCategoryIds);
 
   const { play: previewSound } = useSoundPreview();
   const [editingPlayerId, setEditingPlayerId] = useState<string | null>(null);
   const editingPlayer = players.find((player) => player.id === editingPlayerId) ?? null;
 
+  const isMix = selectedCategoryId === MIX_CATEGORY_ID;
+  const activeMixCategoryIds = resolveActiveMixCategoryIds(mixCategoryIds, baseCategories);
   const category = selectedCategoryId ? getCategoryById(selectedCategoryId) : undefined;
+  const displayedWordCount = isMix
+    ? buildMixWords(activeMixCategoryIds, baseCategories).length
+    : (category?.palabras.length ?? 0);
   const accent = getStageAccent(selectedCategoryId);
   const roundsIndex = getRoundsIndex(totalRounds, infiniteMode);
 
@@ -142,9 +157,27 @@ export default function GameSetup() {
             </Animated.Text>
             <KineticText text={category.titulo} style={styles.title} align="center" delay={160} />
             <Animated.Text entering={FadeIn.delay(450).duration(300)} style={styles.description}>
-              {category.descripcion} · {t("home.wordCount", { count: category.palabras.length })}
+              {category.descripcion} · {t("home.wordCount", { count: displayedWordCount })}
             </Animated.Text>
           </View>
+        ) : null}
+
+        {/* ── Mix categories customization ──────────────────────────────── */}
+        {isMix ? (
+          <>
+            <Animated.Text entering={FadeIn.delay(170)} style={stageStyles.sectionLabel}>
+              {t("mix.categoriesSection")}
+            </Animated.Text>
+            <Animated.View entering={FadeInDown.delay(190).springify().damping(16)}>
+              <StagePanel>
+                <MixCategorySelector
+                  categories={baseCategories}
+                  selectedIds={activeMixCategoryIds}
+                  onChange={setMixCategoryIds}
+                />
+              </StagePanel>
+            </Animated.View>
+          </>
         ) : null}
 
         {/* ── Players ────────────────────────────────────────────────────── */}

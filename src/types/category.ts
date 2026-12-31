@@ -1,7 +1,11 @@
+export type WordDifficulty = "facil" | "normal" | "dificil";
+
 export interface Word {
   id: string;
   texto: string;
-  dificultad?: "facil" | "normal" | "dificil";
+  dificultad?: WordDifficulty;
+  categoriaId?: string;
+  categoriaTitulo?: string;
 }
 
 export interface Category {

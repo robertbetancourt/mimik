@@ -18,7 +18,12 @@
   },
   "mix": {
     "title": "Mix",
-    "description": "A bit of every category."
+    "description": "A bit of every category.",
+    "categoriesSection": "Categories in the mix",
+    "selectedCount": "{{selected}} of {{total}} active",
+    "presetFamily": "Family",
+    "presetAll": "All",
+    "customizeHint": "Tap a category to include or exclude it. Your selection is saved automatically."
   },
   "home": {
     "greeting": "Welcome,",

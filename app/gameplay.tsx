@@ -3,7 +3,7 @@ import * as Haptics from "expo-haptics";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
 import { X } from "lucide-react-native";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { BackHandler, Pressable, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import Animated, {
@@ -20,6 +20,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ConfirmDialog } from "@/components/ui/ConfirmDialog";
 import { getCategoryById } from "@/features/categories";
+import { buildMixWords, MIX_CATEGORY_ID } from "@/features/categories/mix";
 import { endTurnSounds } from "@/features/gameplay/endTurnSounds";
 import { usePlayedWordsStore } from "@/features/gameplay/playedWordsStore";
 import { KineticWord } from "@/features/gameplay/stage/KineticWord";
@@ -32,6 +33,7 @@ import { useGameplaySession } from "@/features/gameplay/useGameplaySession";
 import { useGameplaySounds } from "@/features/gameplay/useGameplaySounds";
 import { useSoundPreview } from "@/features/gameplay/useSoundPreview";
 import { useStageMusic } from "@/features/gameplay/useStageMusic";
+import { filterWordsByDifficulty } from "@/features/gameplay/wordFilter";
 import { useMatchStore } from "@/features/match/store";
 import { useSettingsStore } from "@/features/settings/settingsStore";
 import { useLockOrientation } from "@/lib/useLockOrientation";
@@ -97,6 +99,8 @@ export default function Gameplay() {
   const survivalMode = useMatchStore((state) => state.survivalMode);
   const goldenWordsEnabled = useMatchStore((state) => state.goldenWordsEnabled);
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
+  const mixCategoryIds = useSettingsStore((s) => s.mixCategoryIds);
+  const isMix = selectedCategoryId === MIX_CATEGORY_ID;
   const category = selectedCategoryId ? getCategoryById(selectedCategoryId) : undefined;
   const accent = getStageAccent(selectedCategoryId);
 
@@ -112,15 +116,20 @@ export default function Gameplay() {
   const currentPlayerIndex = useMatchStore((state) => state.currentPlayerIndex);
   const currentPlayer = players[currentPlayerIndex];
 
-  const allCategoryWords = category?.palabras ?? [];
+  const allCategoryWords = useMemo(
+    () => (isMix ? buildMixWords(mixCategoryIds) : (category?.palabras ?? [])),
+    [isMix, mixCategoryIds, category],
+  );
 
-  // Filter words by the current player's difficulty level.
-  // Words without a "dificultad" field are treated as "normal".
-  // If fewer than 15 words exist at the player's level, fall back to the
-  // full pool so the game never breaks on sparsely-tagged categories.
+  // Progressive difficulty filter:
+  // - "facil": easy words only
+  // - "normal": easy + normal words
+  // - "dificil": all words
   const playerDifficulty = currentPlayer?.dificultad ?? "normal";
-  const difficultyPool = allCategoryWords.filter((w) => (w.dificultad ?? "normal") === playerDifficulty);
-  const wordPool = difficultyPool.length >= 15 ? difficultyPool : allCategoryWords;
+  const wordPool = useMemo(
+    () => filterWordsByDifficulty(allCategoryWords, playerDifficulty),
+    [allCategoryWords, playerDifficulty],
+  );
 
   const unplayedWords = wordPool.filter((w) => !playedWordIds.includes(w.id));
   const availableWords = unplayedWords.length >= 15 ? unplayedWords : wordPool;
@@ -317,18 +326,49 @@ export default function Gameplay() {
         ) : null}
       </View>
 
-      {/* Golden word tag above the word */}
-      {isGoldenWord && (status === "playing" || status === "feedback") ? (
-        <Animated.View
-          entering={ZoomIn.springify().damping(10)}
-          exiting={FadeOut.duration(150)}
+      {/* Top-center tags above the word: Mix source category + golden word */}
+      {(status === "playing" || status === "feedback") &&
+      (isGoldenWord || (isMix && Boolean(currentWord?.categoriaTitulo))) ? (
+        <View
           pointerEvents="none"
-          style={{ position: "absolute", top: hudY + 4, left: 0, right: 0, alignItems: "center" }}
+          style={{
+            position: "absolute",
+            top: hudY + 4,
+            left: 0,
+            right: 0,
+            flexDirection: "row",
+            justifyContent: "center",
+            alignItems: "center",
+            gap: 8,
+          }}
         >
-          <View style={styles.goldenTag}>
-            <Text style={styles.goldenTagText}>{t("gameplay.goldenWord")}</Text>
-          </View>
-        </Animated.View>
+          {isMix && currentWord?.categoriaTitulo ? (
+            <Animated.View
+              key={currentWord.id}
+              entering={roadtripMode ? undefined : FadeIn.duration(160)}
+              exiting={FadeOut.duration(120)}
+              style={styles.mixCategoryTag}
+            >
+              <View
+                style={[
+                  styles.mixCategoryDot,
+                  { backgroundColor: getStageAccent(currentWord.categoriaId).a },
+                ]}
+              />
+              <Text style={styles.mixCategoryTagText}>{currentWord.categoriaTitulo}</Text>
+            </Animated.View>
+          ) : null}
+
+          {isGoldenWord ? (
+            <Animated.View
+              entering={ZoomIn.springify().damping(10)}
+              exiting={FadeOut.duration(150)}
+              style={styles.goldenTag}
+            >
+              <Text style={styles.goldenTagText}>{t("gameplay.goldenWord")}</Text>
+            </Animated.View>
+          ) : null}
+        </View>
       ) : null}
 
       <StageFeedback feedback={showFeedback} golden={isGoldenWord} feedbackKey={feedbackKey} />
@@ -459,6 +499,29 @@ const styles = StyleSheet.create({
     borderColor: "rgba(255,213,74,0.55)",
   },
   goldenTagText: { fontFamily: "Urbanist_700Bold", fontSize: 14, color: STAGE_GOLD, letterSpacing: 1.5 },
+  mixCategoryTag: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 7,
+    borderRadius: 999,
+    paddingHorizontal: 13,
+    paddingVertical: 5,
+    backgroundColor: "rgba(255,255,255,0.10)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.18)",
+  },
+  mixCategoryDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+  },
+  mixCategoryTagText: {
+    fontFamily: "Urbanist_700Bold",
+    fontSize: 13,
+    color: "rgba(255,255,255,0.88)",
+    letterSpacing: 1.2,
+    textTransform: "uppercase",
+  },
   touchZone: { flex: 1, justifyContent: "center" },
   touchHint: {
     position: "absolute",

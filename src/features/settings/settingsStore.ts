@@ -39,6 +39,12 @@ interface SettingsState {
    */
   roadtripMode: boolean;
   setRoadtripMode: (enabled: boolean) => void;
+
+  /**
+   * Category IDs included when playing Mix. Empty array means all categories.
+   */
+  mixCategoryIds: string[];
+  setMixCategoryIds: (categoryIds: string[]) => void;
 }
 
 export const useSettingsStore = create<SettingsState>()(
@@ -55,6 +61,9 @@ export const useSettingsStore = create<SettingsState>()(
 
       roadtripMode: false,
       setRoadtripMode: (roadtripMode) => set({ roadtripMode }),
+
+      mixCategoryIds: [],
+      setMixCategoryIds: (mixCategoryIds) => set({ mixCategoryIds }),
     }),
     {
       name: "mimik-settings-storage",

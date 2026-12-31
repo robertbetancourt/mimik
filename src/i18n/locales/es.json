@@ -18,7 +18,12 @@
   },
   "mix": {
     "title": "Mezcla",
-    "description": "Un poco de todas las categorías."
+    "description": "Un poco de todas las categorías.",
+    "categoriesSection": "Categorías en la mezcla",
+    "selectedCount": "{{selected}} de {{total}} activas",
+    "presetFamily": "Familiar",
+    "presetAll": "Todas",
+    "customizeHint": "Toca una categoría para incluirla o quitarla. Tu selección se guarda automáticamente."
   },
   "home": {
     "greeting": "Bienvenido,",
