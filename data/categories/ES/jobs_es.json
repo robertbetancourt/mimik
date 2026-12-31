@@ -59,37 +59,37 @@
     {
       "id": "piloto",
       "texto": "Piloto",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "carpintero",
       "texto": "Carpintero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "mecanico",
       "texto": "Mecánico",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "cartero",
       "texto": "Cartero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "peluquero",
       "texto": "Peluquero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "dentista",
       "texto": "Dentista",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "jardinero",
       "texto": "Jardinero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "albañil",
@@ -99,12 +99,12 @@
     {
       "id": "granjero",
       "texto": "Granjero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "detective",
       "texto": "Detective",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "abogado",
@@ -194,32 +194,32 @@
     {
       "id": "cajero",
       "texto": "Cajero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pescador",
       "texto": "Pescador",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "fontanero",
       "texto": "Fontanero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "electricista",
       "texto": "Electricista",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "juez",
       "texto": "Juez",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "soldado",
       "texto": "Soldado",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "limpiador",
@@ -329,7 +329,7 @@
     {
       "id": "presidente",
       "texto": "Presidente",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "alcalde",
@@ -349,12 +349,12 @@
     {
       "id": "marinero",
       "texto": "Marinero",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "capitan",
       "texto": "Capitán",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pirata",
@@ -399,7 +399,7 @@
     {
       "id": "director",
       "texto": "Director de Cine",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "productor",
@@ -499,6 +499,51 @@
     {
       "id": "gimnasta",
       "texto": "Gimnasta",
+      "dificultad": "facil"
+    },
+    {
+      "id": "salvavidas",
+      "texto": "Salvavidas",
+      "dificultad": "facil"
+    },
+    {
+      "id": "barbero",
+      "texto": "Barbero",
+      "dificultad": "facil"
+    },
+    {
+      "id": "azafata",
+      "texto": "Azafata",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pastelero",
+      "texto": "Pastelero",
+      "dificultad": "facil"
+    },
+    {
+      "id": "futbolista",
+      "texto": "Futbolista",
+      "dificultad": "facil"
+    },
+    {
+      "id": "chofer-de-bus",
+      "texto": "Chofer de autobús",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bibliotecario",
+      "texto": "Bibliotecario",
+      "dificultad": "normal"
+    },
+    {
+      "id": "guardaespaldas",
+      "texto": "Guardaespaldas",
+      "dificultad": "facil"
+    },
+    {
+      "id": "princesa",
+      "texto": "Princesa",
       "dificultad": "facil"
     }
   ]

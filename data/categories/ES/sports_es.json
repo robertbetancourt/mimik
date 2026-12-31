@@ -159,32 +159,32 @@
     {
       "id": "esqui",
       "texto": "Esquí",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "snowboard",
       "texto": "Snowboard",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "patinaje-artistico",
       "texto": "Patinaje Artístico",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "atletismo",
       "texto": "Atletismo",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "maraton",
       "texto": "Maratón",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "ciclismo",
       "texto": "Ciclismo",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "ciclismo-de-montana",
@@ -209,7 +209,7 @@
     {
       "id": "formula-1",
       "texto": "Fórmula 1",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "rally",
@@ -229,7 +229,7 @@
     {
       "id": "gimnasia-artistica",
       "texto": "Gimnasia Artística",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "gimnasia-ritmica",
@@ -254,7 +254,7 @@
     {
       "id": "escalada",
       "texto": "Escalada",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "senderismo",
@@ -264,7 +264,7 @@
     {
       "id": "paracaidismo",
       "texto": "Paracaidismo",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "parapente",
@@ -274,7 +274,7 @@
     {
       "id": "buceo",
       "texto": "Buceo",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pesca-deportiva",
@@ -284,37 +284,37 @@
     {
       "id": "tiro-con-arco",
       "texto": "Tiro con Arco",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "equitacion",
       "texto": "Equitación",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "bolos",
       "texto": "Bolos",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "billar",
       "texto": "Billar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "dardos",
       "texto": "Dardos",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "ajedrez",
       "texto": "Ajedrez",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "balonmano",
       "texto": "Balonmano",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "futsal",
@@ -415,6 +415,46 @@
       "id": "ironman",
       "texto": "Ironman",
       "dificultad": "dificil"
+    },
+    {
+      "id": "futbol-sala",
+      "texto": "Fútbol sala",
+      "dificultad": "facil"
+    },
+    {
+      "id": "softbol",
+      "texto": "Sóftbol",
+      "dificultad": "facil"
+    },
+    {
+      "id": "remo",
+      "texto": "Remo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "kayak",
+      "texto": "Kayak",
+      "dificultad": "facil"
+    },
+    {
+      "id": "salto-de-longitud",
+      "texto": "Salto largo",
+      "dificultad": "normal"
+    },
+    {
+      "id": "carrera-de-relevos",
+      "texto": "Carrera de relevos",
+      "dificultad": "facil"
+    },
+    {
+      "id": "voley-playa",
+      "texto": "Vóley playa",
+      "dificultad": "facil"
+    },
+    {
+      "id": "dominos",
+      "texto": "Dominó",
+      "dificultad": "facil"
     }
   ]
 }

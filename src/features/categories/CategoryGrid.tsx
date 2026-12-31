@@ -13,23 +13,37 @@ interface CategoryGridProps {
   onSelect: (categoryId: string) => void;
 }
 
-interface ColumnItem {
+export interface GridCardItem {
   category: Category;
   variant: StageCategoryCardVariant;
   index: number;
 }
 
-// Categories are grouped into blocks of 3: one "tall" card and a pair of
-// regular cards that together match its height. Each block alternates which
-// side gets the tall card, producing the zigzag rhythm down the screen.
+export interface CategoryGridLayout {
+  left: GridCardItem[];
+  right: GridCardItem[];
+  trailingWide: GridCardItem | null;
+}
+
+// Categories are grouped into blocks of 3: one "hero" tall card and a pair of
+// regular cards that together match its height. Each block alternates sides to
+// create a zigzag rhythm. Remainders are balanced explicitly so the bottom of
+// the grid never leaves an empty gap:
+// - remainder 1 -> full-width horizontal "wide" banner card below the columns
+// - remainder 2 -> one regular "default" card in each column side by side
 const BLOCK_SIZE = 3;
 
-function splitIntoColumns(categories: Category[]): [ColumnItem[], ColumnItem[]] {
-  const left: ColumnItem[] = [];
-  const right: ColumnItem[] = [];
+export function buildCategoryGridLayout(categories: readonly Category[]): CategoryGridLayout {
+  const left: GridCardItem[] = [];
+  const right: GridCardItem[] = [];
+  let trailingWide: GridCardItem | null = null;
   let index = 0;
 
-  for (let start = 0, blockIndex = 0; start < categories.length; start += BLOCK_SIZE, blockIndex++) {
+  const fullBlockCount = Math.floor(categories.length / BLOCK_SIZE);
+  const fullItemsEnd = fullBlockCount * BLOCK_SIZE;
+
+  for (let blockIndex = 0; blockIndex < fullBlockCount; blockIndex++) {
+    const start = blockIndex * BLOCK_SIZE;
     const [tall, ...pair] = categories.slice(start, start + BLOCK_SIZE);
     const tallColumn = blockIndex % 2 === 0 ? left : right;
     const pairColumn = blockIndex % 2 === 0 ? right : left;
@@ -38,14 +52,22 @@ function splitIntoColumns(categories: Category[]): [ColumnItem[], ColumnItem[]] 
     pair.forEach((category) => pairColumn.push({ category, variant: "default", index: index++ }));
   }
 
-  return [left, right];
+  const remainder = categories.slice(fullItemsEnd);
+  if (remainder.length === 1) {
+    trailingWide = { category: remainder[0], variant: "wide", index: index++ };
+  } else if (remainder.length === 2) {
+    left.push({ category: remainder[0], variant: "default", index: index++ });
+    right.push({ category: remainder[1], variant: "default", index: index++ });
+  }
+
+  return { left, right, trailingWide };
 }
 
 function CategoryColumn({
   items,
   onSelect,
 }: {
-  items: ColumnItem[];
+  items: GridCardItem[];
   onSelect: (categoryId: string) => void;
 }) {
   return (
@@ -69,12 +91,31 @@ function CategoryColumn({
 }
 
 export function CategoryGrid({ categories, onSelect }: CategoryGridProps) {
-  const [leftColumn, rightColumn] = splitIntoColumns(categories);
+  const { left, right, trailingWide } = buildCategoryGridLayout(categories);
 
   return (
-    <View className="flex-row" style={{ gap: CARD_GAP }}>
-      <CategoryColumn items={leftColumn} onSelect={onSelect} />
-      <CategoryColumn items={rightColumn} onSelect={onSelect} />
+    <View style={{ gap: CARD_GAP }}>
+      {left.length > 0 || right.length > 0 ? (
+        <View className="flex-row" style={{ gap: CARD_GAP }}>
+          <CategoryColumn items={left} onSelect={onSelect} />
+          <CategoryColumn items={right} onSelect={onSelect} />
+        </View>
+      ) : null}
+
+      {trailingWide ? (
+        <StageCategoryCard
+          key={trailingWide.category.id}
+          variant="wide"
+          index={trailingWide.index}
+          illustration={categoryIllustrations[trailingWide.category.id]}
+          title={trailingWide.category.titulo}
+          description={trailingWide.category.descripcion}
+          wordCount={trailingWide.category.palabras.length}
+          accent={getStageAccent(trailingWide.category.id)}
+          categoryId={trailingWide.category.id}
+          onSelect={onSelect}
+        />
+      ) : null}
     </View>
   );
 }

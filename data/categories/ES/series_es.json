@@ -69,7 +69,7 @@
     {
       "id": "modern-family",
       "texto": "Modern Family",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "two-and-a-half-men",
@@ -129,7 +129,7 @@
     {
       "id": "gravity-falls",
       "texto": "Gravity Falls",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "avatar-the-last-airbender",
@@ -269,7 +269,7 @@
     {
       "id": "greys-anatomy",
       "texto": "Grey's Anatomy",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "the-good-doctor",
@@ -369,7 +369,7 @@
     {
       "id": "malcolm-in-the-middle",
       "texto": "Malcolm el de en Medio",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "alf",
@@ -379,17 +379,17 @@
     {
       "id": "el-chavo-del-ocho",
       "texto": "El Chavo del 8",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "el-chapulin-colorado",
       "texto": "El Chapulín Colorado",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "yo-soy-betty-la-fea",
       "texto": "Yo Soy Betty, la Fea",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "narcos",
@@ -404,12 +404,12 @@
     {
       "id": "tom-and-jerry",
       "texto": "Tom y Jerry",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "looney-tunes",
       "texto": "Looney Tunes",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "dexters-laboratory",
@@ -419,7 +419,7 @@
     {
       "id": "the-powerpuff-girls",
       "texto": "Las Chicas Superpoderosas",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "courage-the-cowardly-dog",
@@ -429,7 +429,7 @@
     {
       "id": "the-flintstones",
       "texto": "Los Picapiedra",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "the-jetsons",
@@ -479,7 +479,7 @@
     {
       "id": "doraemon",
       "texto": "Doraemon",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "heidi",
@@ -499,7 +499,7 @@
     {
       "id": "teenage-mutant-ninja-turtles",
       "texto": "Las Tortugas Ninja",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "thundercats",
@@ -669,7 +669,7 @@
     {
       "id": "bluey",
       "texto": "Bluey",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "bojack-horseman",
@@ -685,6 +685,66 @@
       "id": "xena-warrior-princess",
       "texto": "Xena: la princesa guerrera",
       "dificultad": "dificil"
+    },
+    {
+      "id": "dragon-ball-z",
+      "texto": "Dragon Ball Z",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pokemon-series",
+      "texto": "Pokémon",
+      "dificultad": "facil"
+    },
+    {
+      "id": "peppa-pig-series",
+      "texto": "Peppa Pig",
+      "dificultad": "facil"
+    },
+    {
+      "id": "scooby-doo-series",
+      "texto": "Scooby-Doo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "miraculous-ladybug",
+      "texto": "Miraculous: Ladybug",
+      "dificultad": "facil"
+    },
+    {
+      "id": "icarly",
+      "texto": "iCarly",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hannah-montana",
+      "texto": "Hannah Montana",
+      "dificultad": "facil"
+    },
+    {
+      "id": "drake-y-josh",
+      "texto": "Drake y Josh",
+      "dificultad": "facil"
+    },
+    {
+      "id": "ben-10",
+      "texto": "Ben 10",
+      "dificultad": "facil"
+    },
+    {
+      "id": "plaza-sesamo",
+      "texto": "Plaza Sésamo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "la-rosa-de-guadalupe",
+      "texto": "La Rosa de Guadalupe",
+      "dificultad": "facil"
+    },
+    {
+      "id": "rebelde",
+      "texto": "Rebelde (RBD)",
+      "dificultad": "facil"
     }
   ]
 }

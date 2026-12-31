@@ -104,7 +104,7 @@
     {
       "id": "detective",
       "texto": "Detective",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "lawyer",
@@ -399,7 +399,7 @@
     {
       "id": "director",
       "texto": "Movie Director",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "producer",
@@ -499,6 +499,51 @@
     {
       "id": "gymnast",
       "texto": "Gymnast",
+      "dificultad": "facil"
+    },
+    {
+      "id": "salvavidas",
+      "texto": "Lifeguard",
+      "dificultad": "facil"
+    },
+    {
+      "id": "barbero",
+      "texto": "Barber",
+      "dificultad": "facil"
+    },
+    {
+      "id": "azafata",
+      "texto": "Flight attendant",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pastelero",
+      "texto": "Pastry chef",
+      "dificultad": "facil"
+    },
+    {
+      "id": "futbolista",
+      "texto": "Soccer player",
+      "dificultad": "facil"
+    },
+    {
+      "id": "chofer-de-bus",
+      "texto": "Bus driver",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bibliotecario",
+      "texto": "Librarian",
+      "dificultad": "normal"
+    },
+    {
+      "id": "guardaespaldas",
+      "texto": "Bodyguard",
+      "dificultad": "facil"
+    },
+    {
+      "id": "princesa",
+      "texto": "Princess",
       "dificultad": "facil"
     }
   ]
