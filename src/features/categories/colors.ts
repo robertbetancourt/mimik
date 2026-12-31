@@ -17,4 +17,5 @@ export const categoryColors: Record<Category["id"], string> = {
   jobs: "#FCE4D6",
   actions: "#DCEAF6",
   anime: "#F4DCEE",
+  objects: "#DDEFF5",
 };

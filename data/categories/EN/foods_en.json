@@ -194,7 +194,7 @@
     {
       "id": "arepa",
       "texto": "Arepa",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tequenos",
@@ -244,17 +244,17 @@
     {
       "id": "ensalada",
       "texto": "Salad",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "sopa",
       "texto": "Soup",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "sandwich",
       "texto": "Sandwich",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "panqueques",
@@ -264,7 +264,7 @@
     {
       "id": "waffles",
       "texto": "Waffles",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tostadas-francesas",
@@ -299,52 +299,52 @@
     {
       "id": "donas",
       "texto": "Donuts",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pastel",
       "texto": "Cake",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "cupcake",
       "texto": "Cupcake",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "brownie",
       "texto": "Brownie",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "galletas",
       "texto": "Cookies",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "helado",
       "texto": "Ice Cream",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "chocolate",
       "texto": "Chocolate",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "caramelo",
       "texto": "Candy",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "algodon-de-azucar",
       "texto": "Cotton Candy",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "palomitas-de-maiz",
       "texto": "Popcorn",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pretzel",
@@ -449,17 +449,17 @@
     {
       "id": "chocolate-caliente",
       "texto": "Hot Chocolate",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "limonada",
       "texto": "Lemonade",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "jugo-de-naranja",
       "texto": "Orange Juice",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "malteada",
@@ -474,7 +474,7 @@
     {
       "id": "refresco",
       "texto": "Soft Drink",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "agua",
@@ -519,7 +519,87 @@
     {
       "id": "churros",
       "texto": "Churros",
-      "dificultad": "dificil"
+      "dificultad": "facil"
+    },
+    {
+      "id": "cachapa",
+      "texto": "Cachapa",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hallaca",
+      "texto": "Hallaca",
+      "dificultad": "normal"
+    },
+    {
+      "id": "manzana",
+      "texto": "Apple",
+      "dificultad": "facil"
+    },
+    {
+      "id": "banana",
+      "texto": "Banana",
+      "dificultad": "facil"
+    },
+    {
+      "id": "fresa",
+      "texto": "Strawberry",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sandia",
+      "texto": "Watermelon",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pina",
+      "texto": "Pineapple",
+      "dificultad": "facil"
+    },
+    {
+      "id": "mango",
+      "texto": "Mango",
+      "dificultad": "facil"
+    },
+    {
+      "id": "uvas",
+      "texto": "Grapes",
+      "dificultad": "facil"
+    },
+    {
+      "id": "naranja",
+      "texto": "Orange",
+      "dificultad": "facil"
+    },
+    {
+      "id": "queso",
+      "texto": "Cheese",
+      "dificultad": "facil"
+    },
+    {
+      "id": "arroz",
+      "texto": "Rice",
+      "dificultad": "facil"
+    },
+    {
+      "id": "huevo",
+      "texto": "Fried egg",
+      "dificultad": "facil"
+    },
+    {
+      "id": "leche",
+      "texto": "Milk",
+      "dificultad": "facil"
+    },
+    {
+      "id": "chicle",
+      "texto": "Bubble gum",
+      "dificultad": "facil"
+    },
+    {
+      "id": "torta-cumpleanos",
+      "texto": "Birthday cake",
+      "dificultad": "facil"
     }
   ]
 }

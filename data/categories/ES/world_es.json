@@ -9,7 +9,7 @@
     {
       "id": "afganistan",
       "texto": "Afganistán",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "alemania",
@@ -19,12 +19,12 @@
     {
       "id": "arabia-saudita",
       "texto": "Arabia Saudita",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "argelia",
       "texto": "Argelia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "argentina",
@@ -39,22 +39,22 @@
     {
       "id": "austria",
       "texto": "Austria",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bahamas",
       "texto": "Bahamas",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bangladesh",
       "texto": "Bangladesh",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "bolivia",
       "texto": "Bolivia",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "brasil",
@@ -64,17 +64,17 @@
     {
       "id": "bulgaria",
       "texto": "Bulgaria",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "belgica",
       "texto": "Bélgica",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "camboya",
       "texto": "Camboya",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "canada",
@@ -84,7 +84,7 @@
     {
       "id": "catar",
       "texto": "Catar",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "cataratas-del-niagara",
@@ -109,7 +109,7 @@
     {
       "id": "corea-del-norte",
       "texto": "Corea del Norte",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "corea-del-sur",
@@ -124,7 +124,7 @@
     {
       "id": "croacia",
       "texto": "Croacia",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "cuba",
@@ -134,7 +134,7 @@
     {
       "id": "dinamarca",
       "texto": "Dinamarca",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "dubai",
@@ -154,22 +154,22 @@
     {
       "id": "el-salvador",
       "texto": "El Salvador",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "emiratos-arabes-unidos",
       "texto": "Emiratos Árabes Unidos",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "eslovaquia",
       "texto": "Eslovaquia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "eslovenia",
       "texto": "Eslovenia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "espana",
@@ -189,17 +189,17 @@
     {
       "id": "etiopia",
       "texto": "Etiopía",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "filipinas",
       "texto": "Filipinas",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "finlandia",
       "texto": "Finlandia",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "francia",
@@ -209,7 +209,7 @@
     {
       "id": "gran-canion",
       "texto": "Gran Cañón",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "gran-muralla-china",
@@ -224,22 +224,22 @@
     {
       "id": "guatemala",
       "texto": "Guatemala",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "haiti",
       "texto": "Haití",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "honduras",
       "texto": "Honduras",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "hungria",
       "texto": "Hungría",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "india",
@@ -249,32 +249,32 @@
     {
       "id": "indonesia",
       "texto": "Indonesia",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "irak",
       "texto": "Irak",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "irlanda",
       "texto": "Irlanda",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "iran",
       "texto": "Irán",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "islandia",
       "texto": "Islandia",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "israel",
       "texto": "Israel",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "italia",
@@ -284,7 +284,7 @@
     {
       "id": "jamaica",
       "texto": "Jamaica",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "japon",
@@ -294,12 +294,12 @@
     {
       "id": "jordania",
       "texto": "Jordania",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "kenia",
       "texto": "Kenia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "londres",
@@ -309,7 +309,7 @@
     {
       "id": "libano",
       "texto": "Líbano",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "machu-picchu",
@@ -319,17 +319,17 @@
     {
       "id": "malasia",
       "texto": "Malasia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "marruecos",
       "texto": "Marruecos",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "mongolia",
       "texto": "Mongolia",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "monte-everest",
@@ -344,22 +344,22 @@
     {
       "id": "nepal",
       "texto": "Nepal",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "nicaragua",
       "texto": "Nicaragua",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "nigeria",
       "texto": "Nigeria",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "noruega",
       "texto": "Noruega",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "nueva-york",
@@ -369,12 +369,12 @@
     {
       "id": "nueva-zelanda",
       "texto": "Nueva Zelanda",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "pakistan",
       "texto": "Pakistán",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "panama",
@@ -384,12 +384,12 @@
     {
       "id": "paraguay",
       "texto": "Paraguay",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "paris",
       "texto": "París",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "paises-bajos",
@@ -399,12 +399,12 @@
     {
       "id": "peru",
       "texto": "Perú",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "piramides-de-guiza",
       "texto": "Pirámides de Guiza",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "polonia",
@@ -414,12 +414,12 @@
     {
       "id": "portugal",
       "texto": "Portugal",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "reino-unido",
       "texto": "Reino Unido",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "republica-checa",
@@ -429,22 +429,22 @@
     {
       "id": "republica-dominicana",
       "texto": "República Dominicana",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "roma",
       "texto": "Roma",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "rumania",
       "texto": "Rumanía",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "rusia",
       "texto": "Rusia",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "rio-de-janeiro",
@@ -454,7 +454,7 @@
     {
       "id": "serbia",
       "texto": "Serbia",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "singapur",
@@ -464,7 +464,7 @@
     {
       "id": "siria",
       "texto": "Siria",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "sudafrica",
@@ -644,7 +644,7 @@
     {
       "id": "coliseo-romano",
       "texto": "Coliseo Romano",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "taj-mahal",
@@ -664,7 +664,7 @@
     {
       "id": "torre-de-pisa",
       "texto": "Torre de Pisa",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "sagrada-familia",
@@ -689,12 +689,12 @@
     {
       "id": "petra",
       "texto": "Petra",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "angkor-wat",
       "texto": "Angkor Wat",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "burj-khalifa",
@@ -709,12 +709,12 @@
     {
       "id": "canal-de-panama",
       "texto": "Canal de Panamá",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "canal-de-suez",
       "texto": "Canal de Suez",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "moais-isla-de-pascua",
@@ -734,42 +734,42 @@
     {
       "id": "k2",
       "texto": "K2",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "aconcagua",
       "texto": "Aconcagua",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "mont-blanc",
       "texto": "Mont Blanc",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "vesubio",
       "texto": "Vesubio",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "etna",
       "texto": "Etna",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "krakatoa",
       "texto": "Krakatoa",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "mauna-loa",
       "texto": "Mauna Loa",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "amazonas",
       "texto": "Amazonas",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "rio-nilo",
@@ -784,17 +784,17 @@
     {
       "id": "rio-yangtse",
       "texto": "Río Yangtsé",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "rio-danubio",
       "texto": "Río Danubio",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "rio-ganges",
       "texto": "Río Ganges",
-      "dificultad": "normal"
+      "dificultad": "dificil"
     },
     {
       "id": "oceano-pacifico",
@@ -834,7 +834,7 @@
     {
       "id": "mar-rojo",
       "texto": "Mar Rojo",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "mar-muerto",
@@ -849,7 +849,7 @@
     {
       "id": "hawai",
       "texto": "Hawái",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "isla-de-pascua",
@@ -929,7 +929,7 @@
     {
       "id": "atacama",
       "texto": "Desierto de Atacama",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "kalahari",
@@ -949,22 +949,22 @@
     {
       "id": "circulo-polar-artico",
       "texto": "Círculo Polar Ártico",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "polo-norte",
       "texto": "Polo Norte",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "polo-sur",
       "texto": "Polo Sur",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "antartida",
       "texto": "Antártida",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "fiordos-de-noruega",
@@ -984,7 +984,7 @@
     {
       "id": "cueva-azul",
       "texto": "Cueva Azul",
-      "dificultad": "facil"
+      "dificultad": "dificil"
     },
     {
       "id": "uluru",
@@ -1039,12 +1039,12 @@
     {
       "id": "tokio",
       "texto": "Tokio",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "torre-eiffel",
       "texto": "Torre Eiffel",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "turquia",
@@ -1064,7 +1064,7 @@
     {
       "id": "venezuela",
       "texto": "Venezuela",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "vietnam",

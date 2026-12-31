@@ -14,7 +14,7 @@
     {
       "id": "elvis-presley",
       "texto": "Elvis Presley",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "madonna",
@@ -29,42 +29,42 @@
     {
       "id": "freddie-mercury",
       "texto": "Freddie Mercury",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-beatles",
       "texto": "The Beatles",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "john-lennon",
       "texto": "John Lennon",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "paul-mccartney",
       "texto": "Paul McCartney",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-rolling-stones",
       "texto": "The Rolling Stones",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "mick-jagger",
       "texto": "Mick Jagger",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "u2",
       "texto": "U2",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bono",
       "texto": "Bono",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "coldplay",
@@ -74,77 +74,77 @@
     {
       "id": "chris-martin",
       "texto": "Chris Martin",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "linkin-park",
       "texto": "Linkin Park",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "chester-bennington",
       "texto": "Chester Bennington",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "metallica",
       "texto": "Metallica",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "guns-n-roses",
       "texto": "Guns N' Roses",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "nirvana",
       "texto": "Nirvana",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "foo-fighters",
       "texto": "Foo Fighters",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "acdc",
       "texto": "AC/DC",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "red-hot-chili-peppers",
       "texto": "Red Hot Chili Peppers",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "green-day",
       "texto": "Green Day",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "blink-182",
       "texto": "Blink-182",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bon-jovi",
       "texto": "Bon Jovi",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "aerosmith",
       "texto": "Aerosmith",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "imagine-dragons",
       "texto": "Imagine Dragons",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "maroon-5",
       "texto": "Maroon 5",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "bruno-mars",
@@ -219,7 +219,7 @@
     {
       "id": "julio-iglesias",
       "texto": "Julio Iglesias",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "luis-miguel",
@@ -239,7 +239,7 @@
     {
       "id": "marco-antonio-solis",
       "texto": "Marco Antonio Solís",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "ricardo-arjona",
@@ -274,17 +274,17 @@
     {
       "id": "bad-bunny",
       "texto": "Bad Bunny",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "ozuna",
       "texto": "Ozuna",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "feid",
       "texto": "Feid",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "anuel-aa",
@@ -299,12 +299,12 @@
     {
       "id": "daddy-yankee",
       "texto": "Daddy Yankee",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "don-omar",
       "texto": "Don Omar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "wisin-y-yandel",
@@ -314,7 +314,7 @@
     {
       "id": "romeo-santos",
       "texto": "Romeo Santos",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "aventura",
@@ -329,7 +329,7 @@
     {
       "id": "mana",
       "texto": "Maná",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "soda-stereo",
@@ -359,12 +359,12 @@
     {
       "id": "los-fabulosos-cadillacs",
       "texto": "Los Fabulosos Cadillacs",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "celia-cruz",
       "texto": "Celia Cruz",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "hector-lavoe",
@@ -374,7 +374,7 @@
     {
       "id": "marc-anthony",
       "texto": "Marc Anthony",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "willie-colon",
@@ -394,12 +394,12 @@
     {
       "id": "chayanne",
       "texto": "Chayanne",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "luis-fonsi",
       "texto": "Luis Fonsi",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "sin-bandera",
@@ -419,7 +419,7 @@
     {
       "id": "morat",
       "texto": "Morat",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "ha-ash",
@@ -464,7 +464,7 @@
     {
       "id": "the-weeknd",
       "texto": "The Weeknd",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "post-malone",
@@ -479,27 +479,27 @@
     {
       "id": "eminem",
       "texto": "Eminem",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "jennifer-lopez",
       "texto": "Jennifer Lopez",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "bob-marley",
       "texto": "Bob Marley",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pitbull",
       "texto": "Pitbull",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "britney-spears",
       "texto": "Britney Spears",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pink-floyd",
@@ -544,7 +544,7 @@
     {
       "id": "lionel-richie",
       "texto": "Lionel Richie",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "stevie-wonder",
@@ -654,22 +654,22 @@
     {
       "id": "ariana-grande",
       "texto": "Ariana Grande",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "olivia-rodrigo",
       "texto": "Olivia Rodrigo",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "harry-styles",
       "texto": "Harry Styles",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "doja-cat",
       "texto": "Doja Cat",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "lizzo",
@@ -679,17 +679,17 @@
     {
       "id": "rosalia",
       "texto": "Rosalía",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "bizarrap",
       "texto": "Bizarrap",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "peso-pluma",
       "texto": "Peso Pluma",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "christian-nodal",
@@ -699,17 +699,17 @@
     {
       "id": "los-tigres-del-norte",
       "texto": "Los Tigres del Norte",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "juanes",
       "texto": "Juanes",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "carlos-vives",
       "texto": "Carlos Vives",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "gloria-estefan",
@@ -750,6 +750,66 @@
       "id": "annie-lennox",
       "texto": "Annie Lennox",
       "dificultad": "dificil"
+    },
+    {
+      "id": "danny-ocean",
+      "texto": "Danny Ocean",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lasso",
+      "texto": "Lasso",
+      "dificultad": "normal"
+    },
+    {
+      "id": "rawayana",
+      "texto": "Rawayana",
+      "dificultad": "normal"
+    },
+    {
+      "id": "oscar-dleon",
+      "texto": "Oscar D'León",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bts",
+      "texto": "BTS",
+      "dificultad": "facil"
+    },
+    {
+      "id": "blackpink",
+      "texto": "BLACKPINK",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sabrina-carpenter",
+      "texto": "Sabrina Carpenter",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sebastian-yatra",
+      "texto": "Sebastián Yatra",
+      "dificultad": "facil"
+    },
+    {
+      "id": "manuel-turizo",
+      "texto": "Manuel Turizo",
+      "dificultad": "normal"
+    },
+    {
+      "id": "maria-becerra",
+      "texto": "María Becerra",
+      "dificultad": "normal"
+    },
+    {
+      "id": "tini",
+      "texto": "TINI",
+      "dificultad": "normal"
+    },
+    {
+      "id": "quevedo",
+      "texto": "Quevedo",
+      "dificultad": "normal"
     }
   ]
 }

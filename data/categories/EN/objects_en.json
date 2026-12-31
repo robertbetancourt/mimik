@@ -1,0 +1,510 @@
+{
+  "id": "objects",
+  "titulo": "Objects",
+  "descripcion": "Everyday and household objects to act out and guess.",
+  "version": 1,
+  "idioma": "en",
+  "ilustracion": "assets/images/categories/objects.png",
+  "palabras": [
+    {
+      "id": "cepillo-de-dientes",
+      "texto": "Toothbrush",
+      "dificultad": "facil"
+    },
+    {
+      "id": "paraguas",
+      "texto": "Umbrella",
+      "dificultad": "facil"
+    },
+    {
+      "id": "mochila",
+      "texto": "Backpack",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bicicleta",
+      "texto": "Bicycle",
+      "dificultad": "facil"
+    },
+    {
+      "id": "almohada",
+      "texto": "Pillow",
+      "dificultad": "facil"
+    },
+    {
+      "id": "espejo",
+      "texto": "Mirror",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tijeras",
+      "texto": "Scissors",
+      "dificultad": "facil"
+    },
+    {
+      "id": "llaves",
+      "texto": "Keys",
+      "dificultad": "facil"
+    },
+    {
+      "id": "linterna",
+      "texto": "Flashlight",
+      "dificultad": "facil"
+    },
+    {
+      "id": "reloj",
+      "texto": "Watch",
+      "dificultad": "facil"
+    },
+    {
+      "id": "escoba",
+      "texto": "Broom",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pelota",
+      "texto": "Ball",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lentes",
+      "texto": "Glasses",
+      "dificultad": "facil"
+    },
+    {
+      "id": "telefono",
+      "texto": "Phone",
+      "dificultad": "facil"
+    },
+    {
+      "id": "televisor",
+      "texto": "Television",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cama",
+      "texto": "Bed",
+      "dificultad": "facil"
+    },
+    {
+      "id": "silla",
+      "texto": "Chair",
+      "dificultad": "facil"
+    },
+    {
+      "id": "mesa",
+      "texto": "Table",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cuchara",
+      "texto": "Spoon",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tenedor",
+      "texto": "Fork",
+      "dificultad": "facil"
+    },
+    {
+      "id": "plato",
+      "texto": "Plate",
+      "dificultad": "facil"
+    },
+    {
+      "id": "vaso",
+      "texto": "Glass",
+      "dificultad": "facil"
+    },
+    {
+      "id": "taza",
+      "texto": "Mug",
+      "dificultad": "facil"
+    },
+    {
+      "id": "botella",
+      "texto": "Bottle",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lapiz",
+      "texto": "Pencil",
+      "dificultad": "facil"
+    },
+    {
+      "id": "libro",
+      "texto": "Book",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cuaderno",
+      "texto": "Notebook",
+      "dificultad": "facil"
+    },
+    {
+      "id": "zapatos",
+      "texto": "Shoes",
+      "dificultad": "facil"
+    },
+    {
+      "id": "gorra",
+      "texto": "Cap",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sombrero",
+      "texto": "Hat",
+      "dificultad": "facil"
+    },
+    {
+      "id": "camisa",
+      "texto": "Shirt",
+      "dificultad": "facil"
+    },
+    {
+      "id": "medias",
+      "texto": "Socks",
+      "dificultad": "facil"
+    },
+    {
+      "id": "toalla",
+      "texto": "Towel",
+      "dificultad": "facil"
+    },
+    {
+      "id": "jabon",
+      "texto": "Soap",
+      "dificultad": "facil"
+    },
+    {
+      "id": "peine",
+      "texto": "Comb",
+      "dificultad": "facil"
+    },
+    {
+      "id": "camara",
+      "texto": "Camera",
+      "dificultad": "facil"
+    },
+    {
+      "id": "audifonos",
+      "texto": "Headphones",
+      "dificultad": "facil"
+    },
+    {
+      "id": "guitarra",
+      "texto": "Guitar",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tambor",
+      "texto": "Drum",
+      "dificultad": "facil"
+    },
+    {
+      "id": "globo",
+      "texto": "Balloon",
+      "dificultad": "facil"
+    },
+    {
+      "id": "vela",
+      "texto": "Candle",
+      "dificultad": "facil"
+    },
+    {
+      "id": "regalo",
+      "texto": "Gift",
+      "dificultad": "facil"
+    },
+    {
+      "id": "martillo",
+      "texto": "Hammer",
+      "dificultad": "facil"
+    },
+    {
+      "id": "escalera",
+      "texto": "Ladder",
+      "dificultad": "facil"
+    },
+    {
+      "id": "carro",
+      "texto": "Car",
+      "dificultad": "facil"
+    },
+    {
+      "id": "avion",
+      "texto": "Airplane",
+      "dificultad": "facil"
+    },
+    {
+      "id": "barco",
+      "texto": "Boat",
+      "dificultad": "facil"
+    },
+    {
+      "id": "puerta",
+      "texto": "Door",
+      "dificultad": "facil"
+    },
+    {
+      "id": "ventana",
+      "texto": "Window",
+      "dificultad": "facil"
+    },
+    {
+      "id": "control-remoto",
+      "texto": "Remote control",
+      "dificultad": "facil"
+    },
+    {
+      "id": "licuadora",
+      "texto": "Blender",
+      "dificultad": "normal"
+    },
+    {
+      "id": "microondas",
+      "texto": "Microwave",
+      "dificultad": "normal"
+    },
+    {
+      "id": "nevera",
+      "texto": "Refrigerator",
+      "dificultad": "normal"
+    },
+    {
+      "id": "plancha",
+      "texto": "Iron",
+      "dificultad": "normal"
+    },
+    {
+      "id": "aspiradora",
+      "texto": "Vacuum cleaner",
+      "dificultad": "normal"
+    },
+    {
+      "id": "lavadora",
+      "texto": "Washing machine",
+      "dificultad": "normal"
+    },
+    {
+      "id": "ventilador",
+      "texto": "Fan",
+      "dificultad": "normal"
+    },
+    {
+      "id": "secador-de-pelo",
+      "texto": "Hair dryer",
+      "dificultad": "normal"
+    },
+    {
+      "id": "despertador",
+      "texto": "Alarm clock",
+      "dificultad": "normal"
+    },
+    {
+      "id": "calculadora",
+      "texto": "Calculator",
+      "dificultad": "normal"
+    },
+    {
+      "id": "computadora",
+      "texto": "Computer",
+      "dificultad": "normal"
+    },
+    {
+      "id": "teclado",
+      "texto": "Keyboard",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cargador",
+      "texto": "Charger",
+      "dificultad": "normal"
+    },
+    {
+      "id": "bateria",
+      "texto": "Battery",
+      "dificultad": "normal"
+    },
+    {
+      "id": "maleta",
+      "texto": "Suitcase",
+      "dificultad": "normal"
+    },
+    {
+      "id": "billetera",
+      "texto": "Wallet",
+      "dificultad": "normal"
+    },
+    {
+      "id": "candado",
+      "texto": "Padlock",
+      "dificultad": "normal"
+    },
+    {
+      "id": "lupa",
+      "texto": "Magnifying glass",
+      "dificultad": "normal"
+    },
+    {
+      "id": "brujula",
+      "texto": "Compass",
+      "dificultad": "normal"
+    },
+    {
+      "id": "telescopio",
+      "texto": "Telescope",
+      "dificultad": "normal"
+    },
+    {
+      "id": "binoculares",
+      "texto": "Binoculars",
+      "dificultad": "normal"
+    },
+    {
+      "id": "patineta",
+      "texto": "Skateboard",
+      "dificultad": "normal"
+    },
+    {
+      "id": "patines",
+      "texto": "Roller skates",
+      "dificultad": "normal"
+    },
+    {
+      "id": "sarten",
+      "texto": "Frying pan",
+      "dificultad": "normal"
+    },
+    {
+      "id": "olla",
+      "texto": "Pot",
+      "dificultad": "normal"
+    },
+    {
+      "id": "tostadora",
+      "texto": "Toaster",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cafetera",
+      "texto": "Coffee maker",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cinta-adhesiva",
+      "texto": "Tape",
+      "dificultad": "normal"
+    },
+    {
+      "id": "engrapadora",
+      "texto": "Stapler",
+      "dificultad": "normal"
+    },
+    {
+      "id": "alcancia",
+      "texto": "Piggy bank",
+      "dificultad": "normal"
+    },
+    {
+      "id": "sacacorchos",
+      "texto": "Corkscrew",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "destornillador",
+      "texto": "Screwdriver",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "taladro",
+      "texto": "Drill",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "serrucho",
+      "texto": "Handsaw",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "extintor",
+      "texto": "Fire extinguisher",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "microscopio",
+      "texto": "Microscope",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "estetoscopio",
+      "texto": "Stethoscope",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "termometro",
+      "texto": "Thermometer",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "reloj-de-arena",
+      "texto": "Hourglass",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "maquina-de-coser",
+      "texto": "Sewing machine",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "maquina-de-escribir",
+      "texto": "Typewriter",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "tocadiscos",
+      "texto": "Record player",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "proyector",
+      "texto": "Projector",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "impresora",
+      "texto": "Printer",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "router",
+      "texto": "Wi-Fi router",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "dron",
+      "texto": "Drone",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "ancla",
+      "texto": "Anchor",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "paracaidas",
+      "texto": "Parachute",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "catapulta",
+      "texto": "Catapult",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "periscopio",
+      "texto": "Periscope",
+      "dificultad": "dificil"
+    }
+  ]
+}

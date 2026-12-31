@@ -18,4 +18,5 @@ export const categoryIllustrations: Record<string, number> = {
   jobs: require("../../../assets/images/categories/jobs.png"),
   actions: require("../../../assets/images/categories/actItOut.png"),
   anime: require("../../../assets/images/categories/animeCartoons.png"),
+  objects: require("../../../assets/images/categories/objects.png"),
 };

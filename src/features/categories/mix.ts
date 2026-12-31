@@ -14,6 +14,7 @@ export const FAMILY_MIX_CATEGORY_IDS = [
   "animales",
   "food",
   "actions",
+  "objects",
   "jobs",
   "deportes",
   "peliculas",

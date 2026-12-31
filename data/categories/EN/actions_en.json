@@ -475,6 +475,106 @@
       "id": "hiccup",
       "texto": "Hiccuping",
       "dificultad": "dificil"
+    },
+    {
+      "id": "montar-bicicleta",
+      "texto": "Ride a bicycle",
+      "dificultad": "facil"
+    },
+    {
+      "id": "saltar-cuerda",
+      "texto": "Jump rope",
+      "dificultad": "facil"
+    },
+    {
+      "id": "abrir-regalo",
+      "texto": "Open a gift",
+      "dificultad": "facil"
+    },
+    {
+      "id": "soplar-velas",
+      "texto": "Blow out candles",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pasear-perro",
+      "texto": "Walk the dog",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lavar-platos",
+      "texto": "Wash the dishes",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-ejercicio",
+      "texto": "Work out",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-cosquillas",
+      "texto": "Tickle",
+      "dificultad": "facil"
+    },
+    {
+      "id": "esconderse",
+      "texto": "Hide",
+      "dificultad": "facil"
+    },
+    {
+      "id": "subir-escaleras",
+      "texto": "Climb stairs",
+      "dificultad": "facil"
+    },
+    {
+      "id": "remar",
+      "texto": "Row a boat",
+      "dificultad": "facil"
+    },
+    {
+      "id": "jugar-futbol",
+      "texto": "Play soccer",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lanzar-pelota",
+      "texto": "Throw a ball",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sacar-lengua",
+      "texto": "Stick out your tongue",
+      "dificultad": "facil"
+    },
+    {
+      "id": "guinar-ojo",
+      "texto": "Wink",
+      "dificultad": "facil"
+    },
+    {
+      "id": "trepar-arbol",
+      "texto": "Climb a tree",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tomar-agua",
+      "texto": "Drink water",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-silencio",
+      "texto": "Shush",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-malabares",
+      "texto": "Juggle",
+      "dificultad": "normal"
+    },
+    {
+      "id": "manejar-moto",
+      "texto": "Ride a motorcycle",
+      "dificultad": "facil"
     }
   ]
 }

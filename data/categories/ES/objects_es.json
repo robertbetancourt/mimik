@@ -1,0 +1,510 @@
+{
+  "id": "objects",
+  "titulo": "Objetos",
+  "descripcion": "Cosas de casa y del día a día para actuar y adivinar.",
+  "version": 1,
+  "idioma": "es",
+  "ilustracion": "assets/images/categories/objects.png",
+  "palabras": [
+    {
+      "id": "cepillo-de-dientes",
+      "texto": "Cepillo de dientes",
+      "dificultad": "facil"
+    },
+    {
+      "id": "paraguas",
+      "texto": "Paraguas",
+      "dificultad": "facil"
+    },
+    {
+      "id": "mochila",
+      "texto": "Mochila",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bicicleta",
+      "texto": "Bicicleta",
+      "dificultad": "facil"
+    },
+    {
+      "id": "almohada",
+      "texto": "Almohada",
+      "dificultad": "facil"
+    },
+    {
+      "id": "espejo",
+      "texto": "Espejo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tijeras",
+      "texto": "Tijeras",
+      "dificultad": "facil"
+    },
+    {
+      "id": "llaves",
+      "texto": "Llaves",
+      "dificultad": "facil"
+    },
+    {
+      "id": "linterna",
+      "texto": "Linterna",
+      "dificultad": "facil"
+    },
+    {
+      "id": "reloj",
+      "texto": "Reloj",
+      "dificultad": "facil"
+    },
+    {
+      "id": "escoba",
+      "texto": "Escoba",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pelota",
+      "texto": "Pelota",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lentes",
+      "texto": "Lentes",
+      "dificultad": "facil"
+    },
+    {
+      "id": "telefono",
+      "texto": "Teléfono",
+      "dificultad": "facil"
+    },
+    {
+      "id": "televisor",
+      "texto": "Televisor",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cama",
+      "texto": "Cama",
+      "dificultad": "facil"
+    },
+    {
+      "id": "silla",
+      "texto": "Silla",
+      "dificultad": "facil"
+    },
+    {
+      "id": "mesa",
+      "texto": "Mesa",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cuchara",
+      "texto": "Cuchara",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tenedor",
+      "texto": "Tenedor",
+      "dificultad": "facil"
+    },
+    {
+      "id": "plato",
+      "texto": "Plato",
+      "dificultad": "facil"
+    },
+    {
+      "id": "vaso",
+      "texto": "Vaso",
+      "dificultad": "facil"
+    },
+    {
+      "id": "taza",
+      "texto": "Taza",
+      "dificultad": "facil"
+    },
+    {
+      "id": "botella",
+      "texto": "Botella",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lapiz",
+      "texto": "Lápiz",
+      "dificultad": "facil"
+    },
+    {
+      "id": "libro",
+      "texto": "Libro",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cuaderno",
+      "texto": "Cuaderno",
+      "dificultad": "facil"
+    },
+    {
+      "id": "zapatos",
+      "texto": "Zapatos",
+      "dificultad": "facil"
+    },
+    {
+      "id": "gorra",
+      "texto": "Gorra",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sombrero",
+      "texto": "Sombrero",
+      "dificultad": "facil"
+    },
+    {
+      "id": "camisa",
+      "texto": "Camisa",
+      "dificultad": "facil"
+    },
+    {
+      "id": "medias",
+      "texto": "Medias",
+      "dificultad": "facil"
+    },
+    {
+      "id": "toalla",
+      "texto": "Toalla",
+      "dificultad": "facil"
+    },
+    {
+      "id": "jabon",
+      "texto": "Jabón",
+      "dificultad": "facil"
+    },
+    {
+      "id": "peine",
+      "texto": "Peine",
+      "dificultad": "facil"
+    },
+    {
+      "id": "camara",
+      "texto": "Cámara",
+      "dificultad": "facil"
+    },
+    {
+      "id": "audifonos",
+      "texto": "Audífonos",
+      "dificultad": "facil"
+    },
+    {
+      "id": "guitarra",
+      "texto": "Guitarra",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tambor",
+      "texto": "Tambor",
+      "dificultad": "facil"
+    },
+    {
+      "id": "globo",
+      "texto": "Globo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "vela",
+      "texto": "Vela",
+      "dificultad": "facil"
+    },
+    {
+      "id": "regalo",
+      "texto": "Regalo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "martillo",
+      "texto": "Martillo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "escalera",
+      "texto": "Escalera",
+      "dificultad": "facil"
+    },
+    {
+      "id": "carro",
+      "texto": "Carro",
+      "dificultad": "facil"
+    },
+    {
+      "id": "avion",
+      "texto": "Avión",
+      "dificultad": "facil"
+    },
+    {
+      "id": "barco",
+      "texto": "Barco",
+      "dificultad": "facil"
+    },
+    {
+      "id": "puerta",
+      "texto": "Puerta",
+      "dificultad": "facil"
+    },
+    {
+      "id": "ventana",
+      "texto": "Ventana",
+      "dificultad": "facil"
+    },
+    {
+      "id": "control-remoto",
+      "texto": "Control remoto",
+      "dificultad": "facil"
+    },
+    {
+      "id": "licuadora",
+      "texto": "Licuadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "microondas",
+      "texto": "Microondas",
+      "dificultad": "normal"
+    },
+    {
+      "id": "nevera",
+      "texto": "Nevera",
+      "dificultad": "normal"
+    },
+    {
+      "id": "plancha",
+      "texto": "Plancha",
+      "dificultad": "normal"
+    },
+    {
+      "id": "aspiradora",
+      "texto": "Aspiradora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "lavadora",
+      "texto": "Lavadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "ventilador",
+      "texto": "Ventilador",
+      "dificultad": "normal"
+    },
+    {
+      "id": "secador-de-pelo",
+      "texto": "Secador de pelo",
+      "dificultad": "normal"
+    },
+    {
+      "id": "despertador",
+      "texto": "Despertador",
+      "dificultad": "normal"
+    },
+    {
+      "id": "calculadora",
+      "texto": "Calculadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "computadora",
+      "texto": "Computadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "teclado",
+      "texto": "Teclado",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cargador",
+      "texto": "Cargador",
+      "dificultad": "normal"
+    },
+    {
+      "id": "bateria",
+      "texto": "Pila",
+      "dificultad": "normal"
+    },
+    {
+      "id": "maleta",
+      "texto": "Maleta",
+      "dificultad": "normal"
+    },
+    {
+      "id": "billetera",
+      "texto": "Billetera",
+      "dificultad": "normal"
+    },
+    {
+      "id": "candado",
+      "texto": "Candado",
+      "dificultad": "normal"
+    },
+    {
+      "id": "lupa",
+      "texto": "Lupa",
+      "dificultad": "normal"
+    },
+    {
+      "id": "brujula",
+      "texto": "Brújula",
+      "dificultad": "normal"
+    },
+    {
+      "id": "telescopio",
+      "texto": "Telescopio",
+      "dificultad": "normal"
+    },
+    {
+      "id": "binoculares",
+      "texto": "Binoculares",
+      "dificultad": "normal"
+    },
+    {
+      "id": "patineta",
+      "texto": "Patineta",
+      "dificultad": "normal"
+    },
+    {
+      "id": "patines",
+      "texto": "Patines",
+      "dificultad": "normal"
+    },
+    {
+      "id": "sarten",
+      "texto": "Sartén",
+      "dificultad": "normal"
+    },
+    {
+      "id": "olla",
+      "texto": "Olla",
+      "dificultad": "normal"
+    },
+    {
+      "id": "tostadora",
+      "texto": "Tostadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cafetera",
+      "texto": "Cafetera",
+      "dificultad": "normal"
+    },
+    {
+      "id": "cinta-adhesiva",
+      "texto": "Cinta adhesiva",
+      "dificultad": "normal"
+    },
+    {
+      "id": "engrapadora",
+      "texto": "Engrapadora",
+      "dificultad": "normal"
+    },
+    {
+      "id": "alcancia",
+      "texto": "Alcancía",
+      "dificultad": "normal"
+    },
+    {
+      "id": "sacacorchos",
+      "texto": "Sacacorchos",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "destornillador",
+      "texto": "Destornillador",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "taladro",
+      "texto": "Taladro",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "serrucho",
+      "texto": "Serrucho",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "extintor",
+      "texto": "Extintor",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "microscopio",
+      "texto": "Microscopio",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "estetoscopio",
+      "texto": "Estetoscopio",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "termometro",
+      "texto": "Termómetro",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "reloj-de-arena",
+      "texto": "Reloj de arena",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "maquina-de-coser",
+      "texto": "Máquina de coser",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "maquina-de-escribir",
+      "texto": "Máquina de escribir",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "tocadiscos",
+      "texto": "Tocadiscos",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "proyector",
+      "texto": "Proyector",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "impresora",
+      "texto": "Impresora",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "router",
+      "texto": "Router Wi-Fi",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "dron",
+      "texto": "Dron",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "ancla",
+      "texto": "Ancla",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "paracaidas",
+      "texto": "Paracaídas",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "catapulta",
+      "texto": "Catapulta",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "periscopio",
+      "texto": "Periscopio",
+      "dificultad": "dificil"
+    }
+  ]
+}

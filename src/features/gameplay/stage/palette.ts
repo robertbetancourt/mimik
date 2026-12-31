@@ -38,6 +38,7 @@ const STAGE_ACCENTS: Record<string, StageAccent> = {
   jobs: { a: "#F59E0B", b: "#14B8A6" },
   actions: { a: "#06B6D4", b: "#F43F5E" },
   anime: { a: "#F472B6", b: "#6366F1" },
+  objects: { a: "#38BDF8", b: "#FBBF24" },
 };
 
 export function getStageAccent(categoryId: string | null | undefined): StageAccent {

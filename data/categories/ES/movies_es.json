@@ -149,32 +149,32 @@
     {
       "id": "harry-potter-y-la-camara-secreta",
       "texto": "Harry Potter y la Cámara Secreta",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "harry-potter-y-el-prisionero-de-azkaban",
       "texto": "Harry Potter y el Prisionero de Azkaban",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-senor-de-los-anillos-la-comunidad-del-anillo",
       "texto": "El Señor de los Anillos: La Comunidad del Anillo",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-senor-de-los-anillos-las-dos-torres",
       "texto": "El Señor de los Anillos: Las Dos Torres",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-senor-de-los-anillos-el-retorno-del-rey",
       "texto": "El Señor de los Anillos: El Retorno del Rey",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-hobbit-un-viaje-inesperado",
       "texto": "El Hobbit: Un Viaje Inesperado",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "jurassic-park",
@@ -189,37 +189,37 @@
     {
       "id": "star-wars-una-nueva-esperanza",
       "texto": "Star Wars: Una Nueva Esperanza",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-imperio-contraataca",
       "texto": "El Imperio Contraataca",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-despertar-de-la-fuerza",
       "texto": "El Despertar de la Fuerza",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-desafio",
       "texto": "Top Gun",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "top-gun-maverick",
       "texto": "Top Gun: Maverick",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "mision-imposible",
       "texto": "Misión Imposible",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "john-wick",
       "texto": "John Wick",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "rapidos-y-furiosos",
@@ -234,32 +234,32 @@
     {
       "id": "piratas-del-caribe-la-maldicion-del-perla-negra",
       "texto": "Piratas del Caribe: La Maldición del Perla Negra",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "indiana-jones-y-los-cazadores-del-arca-perdida",
       "texto": "Indiana Jones y los Cazadores del Arca Perdida",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "gladiador",
       "texto": "Gladiador",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "troya",
       "texto": "Troya",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "300",
       "texto": "300",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "braveheart",
       "texto": "Braveheart",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "matrix",
@@ -269,52 +269,52 @@
     {
       "id": "inception",
       "texto": "El Origen",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "interstellar",
       "texto": "Interestelar",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "oppenheimer",
       "texto": "Oppenheimer",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "tenet",
       "texto": "Tenet",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "dunkerque",
       "texto": "Dunkerque",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "gravity",
       "texto": "Gravity",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "the-martian",
       "texto": "Misión Rescate",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "armageddon",
       "texto": "Armageddon",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-dia-despues-de-manana",
       "texto": "El Día Después de Mañana",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "2012",
       "texto": "2012",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "godzilla",
@@ -329,7 +329,7 @@
     {
       "id": "pacific-rim",
       "texto": "Titanes del Pacífico",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "spider-man",
@@ -344,7 +344,7 @@
     {
       "id": "capitan-america-el-primer-vengador",
       "texto": "Capitán América: El Primer Vengador",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "black-panther",
@@ -379,7 +379,7 @@
     {
       "id": "el-hombre-de-acero",
       "texto": "El Hombre de Acero",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "joker",
@@ -389,17 +389,17 @@
     {
       "id": "suicide-squad",
       "texto": "Suicide Squad",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "forrest-gump",
       "texto": "Forrest Gump",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-naufrago",
       "texto": "El Náufrago",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-diablo-viste-a-la-moda",
@@ -484,7 +484,7 @@
     {
       "id": "depredador",
       "texto": "Depredador",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "jumanji",
@@ -634,7 +634,7 @@
     {
       "id": "avatar-el-camino-del-agua",
       "texto": "Avatar: El Camino del Agua",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "barbie",
@@ -734,7 +734,7 @@
     {
       "id": "depredador-2",
       "texto": "Predator",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "duro-de-matar",
@@ -824,7 +824,7 @@
     {
       "id": "quien-engano-a-roger-rabbit",
       "texto": "¿Quién Engañó a Roger Rabbit?",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "los-croods",
@@ -874,7 +874,7 @@
     {
       "id": "tierra-de-osos",
       "texto": "Tierra de Osos",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "el-cadaver-de-la-novia",
@@ -924,7 +924,7 @@
     {
       "id": "eloso-yogi",
       "texto": "El Oso Yogi",
-      "dificultad": "facil"
+      "dificultad": "normal"
     },
     {
       "id": "tom-y-jerry",
@@ -1190,6 +1190,16 @@
       "id": "buscando-a-nemo-2",
       "texto": "Buscando a Dory",
       "dificultad": "dificil"
+    },
+    {
+      "id": "lilo-y-stitch",
+      "texto": "Lilo y Stitch",
+      "dificultad": "facil"
+    },
+    {
+      "id": "enredados",
+      "texto": "Enredados",
+      "dificultad": "facil"
     }
   ]
 }

@@ -154,12 +154,12 @@
     {
       "id": "phineas",
       "texto": "Phineas and Ferb",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "perry",
       "texto": "Perry the Platypus",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "stewie",
@@ -374,6 +374,96 @@
     {
       "id": "oliver",
       "texto": "Captain Tsubasa",
+      "dificultad": "normal"
+    },
+    {
+      "id": "goku",
+      "texto": "Goku",
+      "dificultad": "facil"
+    },
+    {
+      "id": "naruto",
+      "texto": "Naruto",
+      "dificultad": "facil"
+    },
+    {
+      "id": "stitch",
+      "texto": "Stitch",
+      "dificultad": "facil"
+    },
+    {
+      "id": "bluey-char",
+      "texto": "Bluey",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sonic-char",
+      "texto": "Sonic",
+      "dificultad": "facil"
+    },
+    {
+      "id": "barbie-char",
+      "texto": "Barbie",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hello-kitty",
+      "texto": "Hello Kitty",
+      "dificultad": "facil"
+    },
+    {
+      "id": "winnie-the-pooh",
+      "texto": "Winnie the Pooh",
+      "dificultad": "facil"
+    },
+    {
+      "id": "minnie-mouse",
+      "texto": "Minnie Mouse",
+      "dificultad": "facil"
+    },
+    {
+      "id": "goofy",
+      "texto": "Goofy",
+      "dificultad": "facil"
+    },
+    {
+      "id": "cenicienta",
+      "texto": "Cinderella",
+      "dificultad": "facil"
+    },
+    {
+      "id": "rapunzel",
+      "texto": "Rapunzel",
+      "dificultad": "facil"
+    },
+    {
+      "id": "moana-char",
+      "texto": "Moana",
+      "dificultad": "facil"
+    },
+    {
+      "id": "nemo-char",
+      "texto": "Nemo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "rayo-mcqueen",
+      "texto": "Lightning McQueen",
+      "dificultad": "facil"
+    },
+    {
+      "id": "doraemon",
+      "texto": "Doraemon",
+      "dificultad": "facil"
+    },
+    {
+      "id": "el-chavo",
+      "texto": "El Chavo del 8",
+      "dificultad": "facil"
+    },
+    {
+      "id": "kuromi",
+      "texto": "Kuromi",
       "dificultad": "normal"
     }
   ]

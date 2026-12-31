@@ -59,7 +59,7 @@
     {
       "id": "pescar",
       "texto": "Pescar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tejer",
@@ -74,12 +74,12 @@
     {
       "id": "barrer",
       "texto": "Barrer",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "maquillarse",
       "texto": "Maquillarse",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "afeitarse",
@@ -89,22 +89,22 @@
     {
       "id": "estornudar",
       "texto": "Estornudar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "bostezar",
       "texto": "Bostezar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "escribir",
       "texto": "Escribir",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "cepillarse",
       "texto": "Cepillarse los dientes",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "meditar",
@@ -129,7 +129,7 @@
     {
       "id": "congelarse",
       "texto": "Congelarse",
-      "dificultad": "dificil"
+      "dificultad": "facil"
     },
     {
       "id": "desmayarse",
@@ -209,32 +209,32 @@
     {
       "id": "cocinar",
       "texto": "Cocinar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "limpiar",
       "texto": "Limpiar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "pintar",
       "texto": "Pintar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "dibujar",
       "texto": "Dibujar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tocar-guitarra",
       "texto": "Tocar la guitarra",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "tocar-piano",
       "texto": "Tocar el piano",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "esquiar",
@@ -244,7 +244,7 @@
     {
       "id": "patinar",
       "texto": "Patinar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "surfear",
@@ -334,7 +334,7 @@
     {
       "id": "atar-zapatos",
       "texto": "Atarse los zapatos",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "poner-sombrero",
@@ -424,12 +424,12 @@
     {
       "id": "llamar-puerta",
       "texto": "Llamar a la puerta",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "abrir-puerta",
       "texto": "Abrir una puerta",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "cerrar-puerta",
@@ -459,7 +459,7 @@
     {
       "id": "soplar",
       "texto": "Soplar",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "respirar",
@@ -494,12 +494,112 @@
     {
       "id": "toser",
       "texto": "Toser",
-      "dificultad": "normal"
+      "dificultad": "facil"
     },
     {
       "id": "eructar",
       "texto": "Eructar",
       "dificultad": "dificil"
+    },
+    {
+      "id": "montar-bicicleta",
+      "texto": "Montar bicicleta",
+      "dificultad": "facil"
+    },
+    {
+      "id": "saltar-cuerda",
+      "texto": "Saltar la cuerda",
+      "dificultad": "facil"
+    },
+    {
+      "id": "abrir-regalo",
+      "texto": "Abrir un regalo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "soplar-velas",
+      "texto": "Soplar velas",
+      "dificultad": "facil"
+    },
+    {
+      "id": "pasear-perro",
+      "texto": "Pasear al perro",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lavar-platos",
+      "texto": "Lavar los platos",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-ejercicio",
+      "texto": "Hacer ejercicio",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-cosquillas",
+      "texto": "Hacer cosquillas",
+      "dificultad": "facil"
+    },
+    {
+      "id": "esconderse",
+      "texto": "Esconderse",
+      "dificultad": "facil"
+    },
+    {
+      "id": "subir-escaleras",
+      "texto": "Subir escaleras",
+      "dificultad": "facil"
+    },
+    {
+      "id": "remar",
+      "texto": "Remar",
+      "dificultad": "facil"
+    },
+    {
+      "id": "jugar-futbol",
+      "texto": "Jugar fútbol",
+      "dificultad": "facil"
+    },
+    {
+      "id": "lanzar-pelota",
+      "texto": "Lanzar una pelota",
+      "dificultad": "facil"
+    },
+    {
+      "id": "sacar-lengua",
+      "texto": "Sacar la lengua",
+      "dificultad": "facil"
+    },
+    {
+      "id": "guinar-ojo",
+      "texto": "Guiñar un ojo",
+      "dificultad": "facil"
+    },
+    {
+      "id": "trepar-arbol",
+      "texto": "Trepar un árbol",
+      "dificultad": "facil"
+    },
+    {
+      "id": "tomar-agua",
+      "texto": "Tomar agua",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-silencio",
+      "texto": "Pedir silencio",
+      "dificultad": "facil"
+    },
+    {
+      "id": "hacer-malabares",
+      "texto": "Hacer malabares",
+      "dificultad": "normal"
+    },
+    {
+      "id": "manejar-moto",
+      "texto": "Manejar moto",
+      "dificultad": "facil"
     }
   ]
 }

@@ -16,6 +16,7 @@ import worldEs from "@data/categories/ES/world_es.json";
 import jobsEs from "@data/categories/ES/jobs_es.json";
 import actionsEs from "@data/categories/ES/actions_es.json";
 import animeEs from "@data/categories/ES/anime_es.json";
+import objectsEs from "@data/categories/ES/objects_es.json";
 
 import animalesEn from "@data/categories/EN/animals_en.json";
 import comidaEn from "@data/categories/EN/foods_en.json";
@@ -31,6 +32,7 @@ import worldEn from "@data/categories/EN/world_en.json";
 import jobsEn from "@data/categories/EN/jobs_en.json";
 import actionsEn from "@data/categories/EN/actions_en.json";
 import animeEn from "@data/categories/EN/anime_en.json";
+import objectsEn from "@data/categories/EN/objects_en.json";
 
 const categoriesEs: Category[] = [
   animalesEs,
@@ -47,6 +49,7 @@ const categoriesEs: Category[] = [
   jobsEs,
   actionsEs,
   animeEs,
+  objectsEs,
 ] as unknown as Category[];
 
 const categoriesEn: Category[] = [
@@ -64,6 +67,7 @@ const categoriesEn: Category[] = [
   jobsEn,
   actionsEn,
   animeEn,
+  objectsEn,
 ] as unknown as Category[];
 
 import i18n from "@/i18n";
