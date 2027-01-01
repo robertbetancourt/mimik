@@ -67,21 +67,34 @@ function ScorePill({ points }: { points: number }) {
 }
 
 /** Seconds readout in the corner — grows and turns red in the final stretch. */
-function SecondsReadout({ seconds, urgent }: { seconds: number; urgent: boolean }) {
+function SecondsReadout({
+  seconds,
+  urgent,
+  paused = false,
+}: {
+  seconds: number;
+  urgent: boolean;
+  paused?: boolean;
+}) {
   const scale = useSharedValue(1);
   useEffect(() => {
-    if (!urgent) return;
+    if (!urgent || paused) return;
     scale.value = withSequence(withTiming(1.25, { duration: 90 }), withTiming(1, { duration: 300 }));
-  }, [seconds, urgent, scale]);
+  }, [seconds, urgent, paused, scale]);
   const style = useAnimatedStyle(() => ({ transform: [{ scale: scale.value }] }));
   return (
     <Animated.Text
       style={[
-        { fontFamily: "Urbanist_700Bold", fontSize: urgent ? 48 : 36, color: urgent ? STAGE_URGENT : "rgba(255,255,255,0.75)", includeFontPadding: false },
+        {
+          fontFamily: "Urbanist_700Bold",
+          fontSize: urgent ? 48 : 36,
+          color: paused ? "rgba(255,255,255,0.45)" : urgent ? STAGE_URGENT : "rgba(255,255,255,0.75)",
+          includeFontPadding: false,
+        },
         style,
       ]}
     >
-      {seconds}
+      {paused ? `⏸ ${seconds}` : seconds}
     </Animated.Text>
   );
 }
@@ -148,6 +161,7 @@ export default function Gameplay() {
     isGoldenWord,
     goldenWordIds,
     timeRemaining,
+    isTimerPaused,
     correctWords,
     passedWords,
     points,
@@ -454,7 +468,7 @@ export default function Gameplay() {
             +{effectiveBonus}s
           </Animated.Text>
         ) : null}
-        <SecondsReadout seconds={timeRemaining} urgent={isUrgent} />
+        <SecondsReadout seconds={timeRemaining} urgent={isUrgent} paused={isTimerPaused} />
       </View>
 
       <ConfirmDialog

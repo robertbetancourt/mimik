@@ -18,6 +18,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { AnimatedSplashScreen } from "@/components/ui/AnimatedSplashScreen";
+import { useUiMusic } from "@/features/audio/useUiMusic";
 import { STAGE_BASE } from "@/features/gameplay/stage/palette";
 import { UpdateModal } from "@/features/updates/UpdateModal";
 import { useUpdateStore } from "@/features/updates/updateStore";
@@ -60,6 +61,7 @@ export default function RootLayout() {
   const dismissForNow = useUpdateStore((state) => state.dismissForNow);
   const skipCurrentRelease = useUpdateStore((state) => state.skipCurrentRelease);
   useDarkSystemBars();
+  useUiMusic(splashAnimationFinished);
 
   if (!fontsLoaded) {
     return null;

@@ -40,6 +40,7 @@ export function useGameplaySession(
   // so a re-render with a new array identity can never reshuffle mid-turn.
   const tiltSensitivity = useSettingsStore((s) => s.tiltSensitivity);
   const touchControls = useSettingsStore((s) => s.touchControls);
+  const pauseTimerWhenNotCentered = useSettingsStore((s) => s.pauseTimerWhenNotCentered);
   const tiltThreshold = TILT_THRESHOLDS[tiltSensitivity];
 
   const [state, dispatch] = useReducer(gameplayReducer, null, () => {
@@ -51,16 +52,21 @@ export function useGameplaySession(
     );
   });
 
-  // One continuous clock for the whole live turn. It used to restart on every
-  // status change (playing → feedback → playing), which froze the clock
-  // during feedback and threw away the partial second each time — every
-  // answer quietly added ~1 s to the turn.
-  const isLive = state.status === "playing" || state.status === "feedback" || state.status === "waitingForCenter";
+  // One continuous clock for the whole live turn, optionally paused while
+  // waiting for the player to hold the phone upright/centered again.
+  const isTimerPaused = pauseTimerWhenNotCentered && state.status === "waitingForCenter";
+  const isClockRunning =
+    state.status === "playing" ||
+    state.status === "feedback" ||
+    (!pauseTimerWhenNotCentered && state.status === "waitingForCenter");
   useEffect(() => {
-    if (!isLive) return;
-    const interval = setInterval(() => dispatch({ type: "TICK" }), 1000);
+    if (!isClockRunning) return;
+    const interval = setInterval(
+      () => dispatch({ type: "TICK", pauseWhenNotCentered: pauseTimerWhenNotCentered }),
+      1000,
+    );
     return () => clearInterval(interval);
-  }, [isLive]);
+  }, [isClockRunning, pauseTimerWhenNotCentered]);
 
   // Brief settle beat right after mounting, before gestures are accepted —
   // matches the PREPARING/COUNTDOWN → READY → PLAYING sequence.
@@ -109,6 +115,7 @@ export function useGameplaySession(
     isGoldenWord: currentWord ? state.goldenWordIds.includes(currentWord.id) : false,
     goldenWordIds: state.goldenWordIds,
     timeRemaining: state.timeRemaining,
+    isTimerPaused,
     correctWords: state.correctWords,
     passedWords: state.passedWords,
     points: state.points,

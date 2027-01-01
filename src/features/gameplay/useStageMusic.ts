@@ -3,9 +3,8 @@ import { useEffect, useRef } from "react";
 
 import { useSettingsStore } from "@/features/settings/settingsStore";
 
-const stageLoop = require("../../../assets/sounds/music/stage-loop.wav");
+import { getStageMusicTrack } from "./stageMusicTracks";
 
-const MUSIC_VOLUME = 0.32;
 const BASE_RATE = 1;
 // Over the turn the groove speeds up gradually, then jumps for the final
 // stretch so the music itself tells everyone time is almost out.
@@ -29,15 +28,17 @@ interface UseStageMusicOptions {
 
 export function useStageMusic({ active, timeRemaining, totalSeconds }: UseStageMusicOptions) {
   const musicEnabled = useSettingsStore((s) => s.musicEnabled);
-  const player = useAudioPlayer(stageLoop);
+  const stageMusicTrack = useSettingsStore((s) => s.stageMusicTrack);
+  const track = getStageMusicTrack(stageMusicTrack);
+  const player = useAudioPlayer(track.file);
   const startedRef = useRef(false);
 
   useEffect(() => {
     player.loop = true;
-    player.volume = MUSIC_VOLUME;
+    player.volume = track.volume;
     // Pitch rises with speed on purpose — it adds to the tension.
     player.shouldCorrectPitch = false;
-  }, [player]);
+  }, [player, track.volume]);
 
   useEffect(() => {
     if (!musicEnabled) {

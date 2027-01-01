@@ -8,7 +8,9 @@ import {
   ChevronRight,
   Download,
   Hand,
+  Headphones,
   Music,
+  PauseCircle,
   type LucideIcon,
   Zap,
 } from "lucide-react-native";
@@ -33,6 +35,12 @@ import { withAlpha } from "@/components/stage/StageGlow";
 import { MIX_CATEGORY_ID } from "@/features/categories/mix";
 import { getStageAccent, STAGE_BASE } from "@/features/gameplay/stage/palette";
 import { StageBackground } from "@/features/gameplay/stage/StageBackground";
+import {
+  getStageMusicTrack,
+  STAGE_MUSIC_TRACKS,
+  type StageMusicTrackId,
+} from "@/features/gameplay/stageMusicTracks";
+import { useSoundPreview } from "@/features/gameplay/useSoundPreview";
 import { mimikExpressions } from "@/features/mimik/expressions";
 import { OnboardingSheet } from "@/features/onboarding/OnboardingSheet";
 import {
@@ -48,6 +56,7 @@ import { useLockOrientation } from "@/lib/useLockOrientation";
 
 const ACCENT = getStageAccent(MIX_CATEGORY_ID);
 const ON_COLOR = "#FF7A45";
+const TRACK_PREVIEW_MS = 7000;
 
 function SectionLabel({ label, delay }: { label: string; delay: number }) {
   return (
@@ -114,12 +123,21 @@ export default function Settings() {
   const setTiltSensitivity = useSettingsStore((s) => s.setTiltSensitivity);
   const touchControls = useSettingsStore((s) => s.touchControls);
   const setTouchControls = useSettingsStore((s) => s.setTouchControls);
+  const pauseTimerWhenNotCentered = useSettingsStore((s) => s.pauseTimerWhenNotCentered);
+  const setPauseTimerWhenNotCentered = useSettingsStore((s) => s.setPauseTimerWhenNotCentered);
+  const uiMusicEnabled = useSettingsStore((s) => s.uiMusicEnabled);
+  const setUiMusicEnabled = useSettingsStore((s) => s.setUiMusicEnabled);
   const musicEnabled = useSettingsStore((s) => s.musicEnabled);
   const setMusicEnabled = useSettingsStore((s) => s.setMusicEnabled);
+  const stageMusicTrack = useSettingsStore((s) => s.stageMusicTrack);
+  const setStageMusicTrack = useSettingsStore((s) => s.setStageMusicTrack);
+  const setIsPreviewingAudio = useSettingsStore((s) => s.setIsPreviewingAudio);
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
   const setRoadtripMode = useSettingsStore((s) => s.setRoadtripMode);
   const language = useSettingsStore((s) => s.language);
   const setLanguage = useSettingsStore((s) => s.setLanguage);
+
+  const { play: previewTrack, stop: stopPreview } = useSoundPreview();
 
   const isCheckingUpdates = useUpdateStore((s) => s.isChecking);
   const checkManually = useUpdateStore((s) => s.checkManually);
@@ -128,6 +146,24 @@ export default function Settings() {
 
   const installedVersion = getInstalledAppVersion();
   const versionLabel = formatAppVersion(installedVersion);
+
+  const handleSelectStageTrack = (trackId: StageMusicTrackId) => {
+    setStageMusicTrack(trackId);
+    const track = getStageMusicTrack(trackId);
+    previewTrack(track.file, {
+      volume: track.volume,
+      maxDurationMs: TRACK_PREVIEW_MS,
+      onStart: () => setIsPreviewingAudio(true),
+      onEnd: () => setIsPreviewingAudio(false),
+    });
+  };
+
+  const handleToggleTurnMusic = (enabled: boolean) => {
+    setMusicEnabled(enabled);
+    if (!enabled) {
+      stopPreview();
+    }
+  };
 
   const handleCheckUpdates = async () => {
     if (isCheckingUpdates) return;
@@ -146,6 +182,11 @@ export default function Settings() {
     { label: t("settings.sensitivityMedium"), value: "medium" },
     { label: t("settings.sensitivityHigh"), value: "high" },
   ];
+
+  const trackOptions: { label: string; value: StageMusicTrackId }[] = STAGE_MUSIC_TRACKS.map((track) => ({
+    label: track.labelKey ? t(track.labelKey) : track.defaultLabel,
+    value: track.id,
+  }));
 
   const languageOptions: { label: string; value: AppLanguage }[] = [
     { label: t("settings.languageAuto"), value: "system" },
@@ -166,6 +207,7 @@ export default function Settings() {
           accessibilityRole="button"
           onPress={() => {
             Haptics.selectionAsync();
+            stopPreview();
             router.back();
           }}
           style={styles.backButton}
@@ -187,7 +229,17 @@ export default function Settings() {
           <View style={styles.divider} />
           <TiltTester active threshold={TILT_THRESHOLDS[tiltSensitivity]} />
         </Panel>
-        <Panel delay={240}>
+        <Panel delay={220}>
+          <ToggleRow
+            icon={PauseCircle}
+            color="#38BDF8"
+            label={t("settings.pauseTimerWhenNotCentered")}
+            description={t("settings.pauseTimerWhenNotCenteredDesc")}
+            value={pauseTimerWhenNotCentered}
+            onChange={setPauseTimerWhenNotCentered}
+          />
+        </Panel>
+        <Panel delay={250}>
           <ToggleRow
             icon={Hand}
             color="#22D3EE"
@@ -202,18 +254,41 @@ export default function Settings() {
         <SectionLabel label={t("settings.sound")} delay={290} />
         <Panel delay={320}>
           <ToggleRow
+            icon={Headphones}
+            color="#34D399"
+            label={t("settings.uiMusic")}
+            description={t("settings.uiMusicDesc")}
+            value={uiMusicEnabled}
+            onChange={setUiMusicEnabled}
+          />
+        </Panel>
+        <Panel delay={350}>
+          <ToggleRow
             icon={Music}
             color={ACCENT.b}
             label={t("settings.music")}
             description={t("settings.musicDesc")}
             value={musicEnabled}
-            onChange={setMusicEnabled}
+            onChange={handleToggleTurnMusic}
           />
+          {musicEnabled ? (
+            <>
+              <View style={styles.divider} />
+              <Text style={styles.rowTitle}>{t("settings.musicTrack")}</Text>
+              <View className="mt-3">
+                <StageSegmented
+                  options={trackOptions}
+                  value={stageMusicTrack}
+                  onChange={handleSelectStageTrack}
+                />
+              </View>
+            </>
+          ) : null}
         </Panel>
 
         {/* ── Performance ────────────────────────────────────────────────── */}
-        <SectionLabel label={t("settings.performance")} delay={370} />
-        <Panel delay={400}>
+        <SectionLabel label={t("settings.performance")} delay={390} />
+        <Panel delay={410}>
           <ToggleRow
             icon={Zap}
             color="#FFC531"
@@ -225,14 +300,14 @@ export default function Settings() {
         </Panel>
 
         {/* ── General (Language + Tutorial) ─────────────────────────────── */}
-        <SectionLabel label={t("settings.general")} delay={430} />
-        <Panel delay={450}>
+        <SectionLabel label={t("settings.general")} delay={440} />
+        <Panel delay={460}>
           <Text style={styles.rowTitle}>{t("settings.language")}</Text>
           <View className="mt-3">
             <StageSegmented options={languageOptions} value={language} onChange={setLanguage} />
           </View>
         </Panel>
-        <Panel delay={480}>
+        <Panel delay={490}>
           <Pressable
             accessibilityRole="button"
             onPress={() => {
@@ -258,8 +333,8 @@ export default function Settings() {
         </Panel>
 
         {/* ── Updates ────────────────────────────────────────────────────── */}
-        <SectionLabel label={t("updates.section")} delay={510} />
-        <Panel delay={530}>
+        <SectionLabel label={t("updates.section")} delay={520} />
+        <Panel delay={540}>
           <Pressable
             accessibilityRole="button"
             disabled={isCheckingUpdates}
@@ -295,7 +370,7 @@ export default function Settings() {
           ) : null}
         </Panel>
 
-        <Animated.View entering={FadeIn.delay(560).duration(400)} className="mt-10 items-center">
+        <Animated.View entering={FadeIn.delay(570).duration(400)} className="mt-10 items-center">
           <Image source={mimikExpressions.lookingAtYou} resizeMode="contain" style={{ width: 72, height: 72 }} />
           <Text style={styles.version}>Mimik · {versionLabel}</Text>
         </Animated.View>

@@ -34,7 +34,7 @@ export type GameplayAction =
    */
   | { type: "FEEDBACK_DONE"; skipCenter?: boolean }
   | { type: "CENTERED" }
-  | { type: "TICK" };
+  | { type: "TICK"; pauseWhenNotCentered?: boolean };
 
 export function createInitialGameplayState(
   words: Word[],
@@ -111,7 +111,10 @@ export function gameplayReducer(state: GameplayState, action: GameplayAction): G
       return { ...state, status: "playing" };
 
     case "TICK": {
-      // The clock keeps running through feedback and re-centering.
+      if (state.status === "waitingForCenter" && action.pauseWhenNotCentered) {
+        return state;
+      }
+      // Otherwise the clock keeps running through feedback and re-centering.
       if (state.status !== "playing" && state.status !== "feedback" && state.status !== "waitingForCenter") {
         return state;
       }

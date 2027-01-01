@@ -3,6 +3,7 @@ import * as Localization from "expo-localization";
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 
+import type { StageMusicTrackId } from "@/features/gameplay/stageMusicTracks";
 import i18n from "@/i18n";
 
 export type AppLanguage = "system" | "es" | "en";
@@ -40,9 +41,24 @@ interface SettingsState {
   touchControls: boolean;
   setTouchControls: (enabled: boolean) => void;
 
+  /**
+   * When enabled, the turn timer pauses while waiting for the player to hold
+   * the phone upright/centered again after an answer (`waitingForCenter`).
+   */
+  pauseTimerWhenNotCentered: boolean;
+  setPauseTimerWhenNotCentered: (enabled: boolean) => void;
+
+  /** Background music in menus/UI (pauses automatically during gameplay). */
+  uiMusicEnabled: boolean;
+  setUiMusicEnabled: (enabled: boolean) => void;
+
   /** Background music during a turn — speeds up as the clock runs out. */
   musicEnabled: boolean;
   setMusicEnabled: (enabled: boolean) => void;
+
+  /** Selected music track for gameplay turns. */
+  stageMusicTrack: StageMusicTrackId;
+  setStageMusicTrack: (track: StageMusicTrackId) => void;
 
   /**
    * Roadtrip Mode reduces animations to a minimum to save battery during
@@ -60,6 +76,10 @@ interface SettingsState {
   /** Preferred UI and word language ("system" follows the device locale). */
   language: AppLanguage;
   setLanguage: (language: AppLanguage) => void;
+
+  /** Ephemeral flag (not persisted): temporarily ducks/pauses UI music during preview. */
+  isPreviewingAudio: boolean;
+  setIsPreviewingAudio: (previewing: boolean) => void;
 }
 
 export const useSettingsStore = create<SettingsState>()(
@@ -71,8 +91,18 @@ export const useSettingsStore = create<SettingsState>()(
       touchControls: false,
       setTouchControls: (touchControls) => set({ touchControls }),
 
+      pauseTimerWhenNotCentered: false,
+      setPauseTimerWhenNotCentered: (pauseTimerWhenNotCentered) =>
+        set({ pauseTimerWhenNotCentered }),
+
+      uiMusicEnabled: true,
+      setUiMusicEnabled: (uiMusicEnabled) => set({ uiMusicEnabled }),
+
       musicEnabled: true,
       setMusicEnabled: (musicEnabled) => set({ musicEnabled }),
+
+      stageMusicTrack: "classic",
+      setStageMusicTrack: (stageMusicTrack) => set({ stageMusicTrack }),
 
       roadtripMode: false,
       setRoadtripMode: (roadtripMode) => set({ roadtripMode }),
@@ -88,10 +118,24 @@ export const useSettingsStore = create<SettingsState>()(
           i18n.changeLanguage(resolved).catch(() => {});
         }
       },
+
+      isPreviewingAudio: false,
+      setIsPreviewingAudio: (isPreviewingAudio) => set({ isPreviewingAudio }),
     }),
     {
       name: "mimik-settings-storage",
       storage: createJSONStorage(() => AsyncStorage),
+      partialize: (state) => ({
+        tiltSensitivity: state.tiltSensitivity,
+        touchControls: state.touchControls,
+        pauseTimerWhenNotCentered: state.pauseTimerWhenNotCentered,
+        uiMusicEnabled: state.uiMusicEnabled,
+        musicEnabled: state.musicEnabled,
+        stageMusicTrack: state.stageMusicTrack,
+        roadtripMode: state.roadtripMode,
+        mixCategoryIds: state.mixCategoryIds,
+        language: state.language,
+      }),
       onRehydrateStorage: () => (state) => {
         if (!state) return;
         const resolved = resolveAppLanguage(state.language ?? "system");
