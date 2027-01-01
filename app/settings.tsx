@@ -1,5 +1,5 @@
 import * as Haptics from "expo-haptics";
-import { useRouter } from "expo-router";
+import { useFocusEffect, useRouter } from "expo-router";
 import * as ScreenOrientation from "expo-screen-orientation";
 import { StatusBar } from "expo-status-bar";
 import {
@@ -14,7 +14,7 @@ import {
   type LucideIcon,
   Zap,
 } from "lucide-react-native";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useCallback, useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
   ActivityIndicator,
@@ -131,13 +131,20 @@ export default function Settings() {
   const setMusicEnabled = useSettingsStore((s) => s.setMusicEnabled);
   const stageMusicTrack = useSettingsStore((s) => s.stageMusicTrack);
   const setStageMusicTrack = useSettingsStore((s) => s.setStageMusicTrack);
-  const setIsPreviewingAudio = useSettingsStore((s) => s.setIsPreviewingAudio);
   const roadtripMode = useSettingsStore((s) => s.roadtripMode);
   const setRoadtripMode = useSettingsStore((s) => s.setRoadtripMode);
   const language = useSettingsStore((s) => s.language);
   const setLanguage = useSettingsStore((s) => s.setLanguage);
 
   const { play: previewTrack, stop: stopPreview } = useSoundPreview();
+
+  useFocusEffect(
+    useCallback(() => {
+      return () => {
+        stopPreview();
+      };
+    }, [stopPreview]),
+  );
 
   const isCheckingUpdates = useUpdateStore((s) => s.isChecking);
   const checkManually = useUpdateStore((s) => s.checkManually);
@@ -153,8 +160,7 @@ export default function Settings() {
     previewTrack(track.file, {
       volume: track.volume,
       maxDurationMs: TRACK_PREVIEW_MS,
-      onStart: () => setIsPreviewingAudio(true),
-      onEnd: () => setIsPreviewingAudio(false),
+      duckUiMusic: true,
     });
   };
 

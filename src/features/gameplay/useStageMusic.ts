@@ -41,17 +41,33 @@ export function useStageMusic({ active, timeRemaining, totalSeconds }: UseStageM
   }, [player, track.volume]);
 
   useEffect(() => {
-    if (!musicEnabled) {
-      if (startedRef.current) player.pause();
+    if (!musicEnabled || !active) {
+      try {
+        player.volume = 0;
+        player.pause();
+      } catch {
+        // Ignore if player is not yet loaded.
+      }
       return;
     }
-    if (active) {
+
+    try {
+      player.volume = track.volume;
       player.play();
       startedRef.current = true;
-    } else if (startedRef.current) {
-      player.pause();
+    } catch {
+      // Ignore transient playback errors.
     }
-  }, [active, musicEnabled, player]);
+
+    return () => {
+      try {
+        player.volume = 0;
+        player.pause();
+      } catch {
+        // Ignore if already released.
+      }
+    };
+  }, [active, musicEnabled, player, track.volume]);
 
   const rate = stageMusicRate(timeRemaining, totalSeconds);
   useEffect(() => {
